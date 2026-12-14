@@ -1,7 +1,7 @@
 Package: dvbip-hivxe-ffmpeg
 Version: 9.1-20261214-1
 Architecture: arm64
-Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
+Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
 Installed-Size: 9891
 Section: video
 Priority: optional
@@ -10,138 +10,145 @@ Description: HiVXE hardware-accelerated FFmpeg 9.1 for DVB-IP ARM64
  companion libraries (/usr/local/lib/hivxe-ffmpeg) with HiSilicon
  V4L2-Request and HiVXE hardware encode/decode support.
 Filename: pool/main/dvbip-hivxe-ffmpeg_9.1-20261214-1_arm64.deb
-Size: 3217748
-MD5sum: a44a9dd5750b2015e8e6ff5e29de2312
-SHA1: 64cbfee655b456ef729b8705c8ea1ff1bd6c5df0
-SHA256: 62653dfc4bce7585f489da8665f38e83e6d7773e1937752b8dbba33a3403198c
+Size: 3217844
+MD5sum: 82bda9cf99aaf9f78fb3c36ce6436cb9
+SHA1: c3aad14be3adcd00a032b2dc778e081e1294051b
+SHA256: 2e95030180644781806328ae30fc7dc22ef7272a8e00db4dd93bd0a1ecb94d90
 
 Package: dvbip-kernel-1001
-Version: 6.18.67-20261214-2
+Version: 6.18.68-20261214-1
 Architecture: arm64
-Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
-Installed-Size: 18026
+Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
+Installed-Size: 18234
 Protected: yes
-Depends: dvbip-firmware (>= 20261214-2), kmod
+Depends: dvbip-firmware (>= 20261214-3), kmod
 Conflicts: dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Replaces: dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Section: kernel
 Priority: optional
-Description: Linux 6.18.67 kernel image and modules for DVBIP-1001
- Safely installs /lib/modules/6.18.67-dvbip-1001 without removing the running
+Description: Linux 6.18.68 kernel image and modules for DVBIP-1001
+ Safely installs /lib/modules/6.18.68-dvbip-1001 without removing the running
  kernel's modules and flashes trustedcore.img to /dev/mmcblk0p4 with board verification,
  automatic pre-flash backup (dvbip-rollback), and SHA-256 readback check.
-Filename: pool/main/dvbip-kernel-1001_6.18.67-20261214-2_arm64.deb
-Size: 13153144
-MD5sum: bbf6e9c19f0dce621f8c02ae5f3e3d58
-SHA1: 56792a0ebcad48b0de14e54b2730f2f02a16446c
-SHA256: 4c2be743dba8b1cbcc09286cab6985ef7145fad3a526672f92e91fa4b1658b39
+ Includes built-in FQ/BBR, TUN, WireGuard, TPROXY and IPv6 policy routing.
+Filename: pool/main/dvbip-kernel-1001_6.18.68-20261214-1_arm64.deb
+Size: 13405488
+MD5sum: a85e544525e0a0a886f1e92c8fd72b7e
+SHA1: 54079ce07827aba8c35e8503c737819663c0b685
+SHA256: b9047f80ebfb72bd7df80999e0a985a97ae3998943ab141f5c3fdfe669aae019
 
 Package: dvbip-kernel-1002
-Version: 6.18.67-20261214-2
+Version: 6.18.68-20261214-1
 Architecture: arm64
-Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
-Installed-Size: 24170
+Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
+Installed-Size: 24378
 Protected: yes
-Depends: dvbip-firmware (>= 20261214-2), kmod
+Depends: dvbip-firmware (>= 20261214-3), kmod
 Conflicts: dvbip-kernel-1001, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Replaces: dvbip-kernel-1001, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Section: kernel
 Priority: optional
-Description: Linux 6.18.67 kernel image and modules for DVBIP-1002
- Safely installs /lib/modules/6.18.67-dvbip-1002 without removing the running
+Description: Linux 6.18.68 kernel image and modules for DVBIP-1002
+ Safely installs /lib/modules/6.18.68-dvbip-1002 without removing the running
  kernel's modules and flashes kernel.p4.img to /dev/mmcblk0p4 with board verification,
  automatic pre-flash backup (dvbip-rollback), and SHA-256 readback check.
-Filename: pool/main/dvbip-kernel-1002_6.18.67-20261214-2_arm64.deb
-Size: 13155300
-MD5sum: b8dce2ab806f46cdc379a55ea9450697
-SHA1: 17262c93d699e8105d5998db85ada06f1cc64ff8
-SHA256: cfc803653248d29fa65229e69a119a86fb949e48f4bb18f180cabc62410110da
+ Includes built-in FQ/BBR, TUN, WireGuard, TPROXY and IPv6 policy routing.
+Filename: pool/main/dvbip-kernel-1002_6.18.68-20261214-1_arm64.deb
+Size: 13408316
+MD5sum: 387b213d0f0cfe02931f569f1e0ecc13
+SHA1: ad64a5e980916a3cda68181f45760d5f6fd4067c
+SHA256: 1e5324d3a758c0b0b53e069fcea9951fa8f3824c17321ff39a1764a36c8a497d
 
 Package: dvbip-kernel-1004-mxl214
-Version: 6.18.67-20261214-2
+Version: 6.18.68-20261214-1
 Architecture: arm64
-Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
-Installed-Size: 19072
+Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
+Installed-Size: 19282
 Protected: yes
-Depends: dvbip-firmware (>= 20261214-2), kmod
+Depends: dvbip-firmware (>= 20261214-3), kmod
 Conflicts: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Replaces: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Section: kernel
 Priority: optional
-Description: Linux 6.18.67 kernel image and modules for DVBIP-1004-mxl214
- Safely installs /lib/modules/6.18.67-dvbip-1004 without removing the running
+Description: Linux 6.18.68 kernel image and modules for DVBIP-1004-mxl214
+ Safely installs /lib/modules/6.18.68-dvbip-1004 without removing the running
  kernel's modules and flashes recovery.img to /dev/mmcblk0p3 with board verification,
  automatic pre-flash backup (dvbip-rollback), and SHA-256 readback check.
-Filename: pool/main/dvbip-kernel-1004-mxl214_6.18.67-20261214-2_arm64.deb
-Size: 13174684
-MD5sum: bcf5e5e0258ec11e200bd6cdee8dc5ea
-SHA1: 474e9272999525cece2075558572025b49986754
-SHA256: fe479b09ab5f153c27d56c111f4ad1df47a1e57f9c81a56b71d3abee01264447
+ Includes built-in FQ/BBR, TUN, WireGuard, TPROXY and IPv6 policy routing.
+Filename: pool/main/dvbip-kernel-1004-mxl214_6.18.68-20261214-1_arm64.deb
+Size: 13430876
+MD5sum: 86f7a488a35d4a4a125812f9f2a8eaaa
+SHA1: c01f8a1369cddb4ec886396bc7f39912d3334042
+SHA256: 928cef3f8d87b5906cc9f27e0566affc3399f562d2aa506cd3d6b144b75fccb3
 
 Package: dvbip-kernel-1004-r858
-Version: 6.18.67-20261214-2
+Version: 6.18.68-20261214-1
 Architecture: arm64
-Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
-Installed-Size: 19072
+Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
+Installed-Size: 19282
 Protected: yes
-Depends: dvbip-firmware (>= 20261214-2), kmod
+Depends: dvbip-firmware (>= 20261214-3), kmod
 Conflicts: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1006
 Replaces: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1006
 Section: kernel
 Priority: optional
-Description: Linux 6.18.67 kernel image and modules for DVBIP-1004-r858
- Safely installs /lib/modules/6.18.67-dvbip-1004 without removing the running
+Description: Linux 6.18.68 kernel image and modules for DVBIP-1004-r858
+ Safely installs /lib/modules/6.18.68-dvbip-1004 without removing the running
  kernel's modules and flashes recovery.img to /dev/mmcblk0p3 with board verification,
  automatic pre-flash backup (dvbip-rollback), and SHA-256 readback check.
-Filename: pool/main/dvbip-kernel-1004-r858_6.18.67-20261214-2_arm64.deb
-Size: 13174012
-MD5sum: ac34534c5b4d2429853136c7eb098171
-SHA1: 334e7f34f35a19ebf83fded949f47fbac084a19f
-SHA256: 70459da7579e17bc392732ec4c1d94442a515c935786dbc950cea05ff9ede902
+ Includes built-in FQ/BBR, TUN, WireGuard, TPROXY and IPv6 policy routing.
+Filename: pool/main/dvbip-kernel-1004-r858_6.18.68-20261214-1_arm64.deb
+Size: 13431624
+MD5sum: 41fa52c668b0c28b38e9f5e2098729c8
+SHA1: 89910ea4360bfd9a46b1702eefcd83b2edb7d7e2
+SHA256: 706667b11c45e14423a7428939fa87e17727ae7c9fdc99cbf7e12c1949aab17a
 
 Package: dvbip-kernel-1006
-Version: 6.18.67-20261214-2
+Version: 6.18.68-20261214-1
 Architecture: arm64
-Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
-Installed-Size: 18026
+Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
+Installed-Size: 18234
 Protected: yes
-Depends: dvbip-firmware (>= 20261214-2), kmod
+Depends: dvbip-firmware (>= 20261214-3), kmod
 Conflicts: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858
 Replaces: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858
 Section: kernel
 Priority: optional
-Description: Linux 6.18.67 kernel image and modules for DVBIP-1006
- Safely installs /lib/modules/6.18.67-dvbip-1006 without removing the running
+Description: Linux 6.18.68 kernel image and modules for DVBIP-1006
+ Safely installs /lib/modules/6.18.68-dvbip-1006 without removing the running
  kernel's modules and flashes trustedcore.img to /dev/mmcblk0p4 with board verification,
  automatic pre-flash backup (dvbip-rollback), and SHA-256 readback check.
-Filename: pool/main/dvbip-kernel-1006_6.18.67-20261214-2_arm64.deb
-Size: 13154488
-MD5sum: 9906504b5ab85fdebae9c3fdaa562b2c
-SHA1: c82097da9ea266cc44ba1cc65486817c505a6f01
-SHA256: ea999c83bb22324484f583668b6f6d4e2b043c6da4c2007f4500abb2faa9cfc8
+ Includes built-in FQ/BBR, TUN, WireGuard, TPROXY and IPv6 policy routing.
+Filename: pool/main/dvbip-kernel-1006_6.18.68-20261214-1_arm64.deb
+Size: 13406984
+MD5sum: a654e8ac194755249d833e02a9324dac
+SHA1: ab34831cd6372efb1ec088843bb7c73d06477766
+SHA256: ea3cb446f8c516fe143e5bbe1ed141393731d843d2e12f6ef80e3674637eec72
 
 Package: dvbip-kodi22
-Version: 22.0-20261214-3
+Version: 22.0-20261214-4
 Architecture: arm64
-Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
+Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
 Installed-Size: 112300
+Pre-Depends: libc6 (>= 2.38)
+Depends: libegl1, libgles2, libgbm1, libdrm2, libasound2t64, libass9, libbluray2, libcec7, libcurl3t64-gnutls, libdav1d7, libdisplay-info2, libfmt10, libfreetype6, libfribidi0, libharfbuzz0b, libinput10, liblcms2-2, libmicrohttpd12t64, libnfs14, libopus0, libplist-2.0-4, libpython3.13, libsmbclient0, libspdlog1.15, libsqlite3-0, libtag2, libtinyxml2-11, libudfread0, libxkbcommon0, libxml2, alsa-utils
 Section: video
 Priority: optional
 Description: Kodi 22 (Piers) GBM ARM64 with V4L2-Request, PVR, InputStream and systemd service
- Self-contained Kodi 22 build for Debian 13 ARM64 with kodi.service,
+ Self-contained Kodi 22 build for Debian 13 (Trixie) ARM64 with kodi.service,
  ALSA HDMI passthrough config, pvr.iptvsimple, pvr.hts,
  inputstream.adaptive, inputstream.ffmpegdirect, and repository.dvbip.
-Filename: pool/main/dvbip-kodi22_22.0-20261214-3_arm64.deb
-Size: 39729596
-MD5sum: 4e6d1333f54814029c7ac6f7970366ce
-SHA1: 9102341980345a1c7db2adbdbe25dea8a6c0717d
-SHA256: 7c20b21f91a65a3f956a17698893c988f6e431bc58335f7818be836cc10bf1b3
+Filename: pool/main/dvbip-kodi22_22.0-20261214-4_arm64.deb
+Size: 39726100
+MD5sum: 4029df641b0e5fdc0dc898a115784d9d
+SHA1: a708bb3ddd9efc4939d6995cc64622dcef76de8d
+SHA256: 101db04720d2499c679bef1afbfedfffe59fcefa056edaa8584454b4de2de2db
 
 Package: dvbip-oscam
 Version: 11900-20261214-2
 Architecture: arm64
-Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
-Installed-Size: 1424
+Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
+Installed-Size: 1422
 Depends: libpcsclite1, libusb-1.0-0
 Section: video
 Priority: optional
@@ -149,15 +156,15 @@ Description: OSCam ARM64 with internal SCI, PCSC, libusb and systemd service
  Pre-built OSCam binary (/usr/local/bin/oscam), oscam.service, and
  non-overwriting default configuration files for DVB-IP Linux ARM64.
 Filename: pool/main/dvbip-oscam_11900-20261214-2_arm64.deb
-Size: 628424
-MD5sum: a75ea45e375c0844fb1154db1cf73bd5
-SHA1: 512994f69802cc0df10da704624cf33285ef94a6
-SHA256: 07c73105e037e4bf17658b9d4400c9d763b3e8471cc31c0daef1c42f66cb6912
+Size: 627252
+MD5sum: 3dc79718e7c72bfacc66a739ea674693
+SHA1: 7e42ef139b434f3e5afa42f9e94cbf9004cd29cf
+SHA256: a3e68d35c8df17e7fbbf69151d8baf74878c103d89a04c7e152e832cf9935fd4
 
 Package: dvbip-panel
 Version: 20261214-3
 Architecture: arm64
-Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
+Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
 Installed-Size: 312
 Depends: python3, python3-aiohttp, python3-pil, python3-evdev, fonts-wqy-zenhei, network-manager, wpasupplicant
 Section: admin
@@ -167,84 +174,84 @@ Description: DVB-IP native HDMI TV console and Web management panel
  Wi-Fi management, on-screen soft keyboard, static IP numeric keypad,
  virtual remote, EDID/HDMI control, DVB tuner monitoring, and Kodi fallback.
 Filename: pool/main/dvbip-panel_20261214-3_arm64.deb
-Size: 69072
-MD5sum: 5177f344489af2934bf5785bb25b4974
-SHA1: 089bdf5e7371f4a30a73d52a2074864c8326dccc
-SHA256: 88c3313939955e71b6e5a07f3344795e8ec7644b432571a1487bda1663d40122
+Size: 69080
+MD5sum: 74b15824e0c12df6c2b177b9fab42084
+SHA1: f2b73128ecf1b51f1d642eb3f26cc2224aca9e2f
+SHA256: 72001fa74909eb0ac311d0c421e5f8095b5e6aa6005c00e8abb12232c7a453d3
 
-Package: linux-headers-6.18.67-dvbip-1001
-Version: 6.18.67-1
+Package: linux-headers-6.18.68-dvbip-1001
+Version: 6.18.68-1
 Section: kernel
 Priority: optional
 Architecture: arm64
-Installed-Size: 49685
-Maintainer: hiper25 <whydonit@gmail.com>
+Installed-Size: 49704
+Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
 Depends: libc6 (>= 2.36)
-Recommends: clang, lld, llvm, make, bc
-Description: Linux kernel headers for 6.18.67-dvbip-1001
+Suggests: make, bc, gcc, clang, lld, llvm
+Description: Linux kernel headers for 6.18.68-dvbip-1001
  This package provides kernel header files and AArch64 Kbuild host
- tools for building out-of-tree modules against Linux 6.18.67-dvbip-1001
+ tools for building out-of-tree modules against Linux 6.18.68-dvbip-1001
  (built with LLVM=1 CC=clang LD=ld.lld).
-Filename: pool/main/linux-headers-6.18.67-dvbip-1001_6.18.67-1_arm64.deb
-Size: 8832104
-MD5sum: 8ae3e581a55cdc74d713b6f86f2aec9e
-SHA1: c585d94e1430a7ac0d35881558c911907e696065
-SHA256: a25f6f84e2d1380e096797512169e1247ea60e0957bd308a2a8a71e237abeca4
+Filename: pool/main/linux-headers-6.18.68-dvbip-1001_6.18.68-1_arm64.deb
+Size: 8835480
+MD5sum: b1f0c8f82460594de25443f15966ce68
+SHA1: 099dca7509f000d24bed6d9159acb384d0e618c3
+SHA256: 811c12e882a7899bf2e511e8463b6b4ec48e1ed487f0e032964fac02fe7c7c67
 
-Package: linux-headers-6.18.67-dvbip-1002
-Version: 6.18.67-1
+Package: linux-headers-6.18.68-dvbip-1002
+Version: 6.18.68-1
 Section: kernel
 Priority: optional
 Architecture: arm64
-Installed-Size: 49685
-Maintainer: hiper25 <whydonit@gmail.com>
+Installed-Size: 49705
+Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
 Depends: libc6 (>= 2.36)
-Recommends: clang, lld, llvm, make, bc
-Description: Linux kernel headers for 6.18.67-dvbip-1002
+Suggests: make, bc, gcc, clang, lld, llvm
+Description: Linux kernel headers for 6.18.68-dvbip-1002
  This package provides kernel header files and AArch64 Kbuild host
- tools for building out-of-tree modules against Linux 6.18.67-dvbip-1002
+ tools for building out-of-tree modules against Linux 6.18.68-dvbip-1002
  (built with LLVM=1 CC=clang LD=ld.lld).
-Filename: pool/main/linux-headers-6.18.67-dvbip-1002_6.18.67-1_arm64.deb
-Size: 8831648
-MD5sum: 09001cb67b03b9c03ff500cd431e518b
-SHA1: a1274fdb55f0c98c93dbf4257c9af3cab56ae135
-SHA256: 601050954561bae2f357e3aaeb51a93a8cc8db278f959d41e734d64c618995c5
+Filename: pool/main/linux-headers-6.18.68-dvbip-1002_6.18.68-1_arm64.deb
+Size: 8835784
+MD5sum: 7f1ccb836c8448847feb056acd2d4ab1
+SHA1: 914d9725b8ddc794796dc1830117f7b10988c77f
+SHA256: 1f5e20b592fe82149f6f7988eb3694ccff92e1a8d354e902338089c1c0b80ca1
 
-Package: linux-headers-6.18.67-dvbip-1004
-Version: 6.18.67-1
+Package: linux-headers-6.18.68-dvbip-1004
+Version: 6.18.68-1
 Section: kernel
 Priority: optional
 Architecture: arm64
-Installed-Size: 49686
-Maintainer: hiper25 <whydonit@gmail.com>
+Installed-Size: 49705
+Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
 Depends: libc6 (>= 2.36)
-Recommends: clang, lld, llvm, make, bc
-Description: Linux kernel headers for 6.18.67-dvbip-1004
+Suggests: make, bc, gcc, clang, lld, llvm
+Description: Linux kernel headers for 6.18.68-dvbip-1004
  This package provides kernel header files and AArch64 Kbuild host
- tools for building out-of-tree modules against Linux 6.18.67-dvbip-1004
+ tools for building out-of-tree modules against Linux 6.18.68-dvbip-1004
  (built with LLVM=1 CC=clang LD=ld.lld).
-Filename: pool/main/linux-headers-6.18.67-dvbip-1004_6.18.67-1_arm64.deb
-Size: 8832228
-MD5sum: 5933c0c4e9599cf619b6eb629810ccb0
-SHA1: f5874a730ae945c4472df4b50ba308c2aea9ee4b
-SHA256: f564abdfbbe37559fb6bbd10f4e2ac4ba9815384aef02fd1719f8b433c7806ba
+Filename: pool/main/linux-headers-6.18.68-dvbip-1004_6.18.68-1_arm64.deb
+Size: 8836376
+MD5sum: 2c0e6785eaf03805e22cf9a47c8fc0af
+SHA1: 187a10a35a271678dbe0826ba40c86b32602ded7
+SHA256: c676477c6a059e04ce25fc3a06fa4e9af4b813cfb749c157384e2184c14c5524
 
-Package: linux-headers-6.18.67-dvbip-1006
-Version: 6.18.67-1
+Package: linux-headers-6.18.68-dvbip-1006
+Version: 6.18.68-1
 Section: kernel
 Priority: optional
 Architecture: arm64
-Installed-Size: 49685
-Maintainer: hiper25 <whydonit@gmail.com>
+Installed-Size: 49704
+Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
 Depends: libc6 (>= 2.36)
-Recommends: clang, lld, llvm, make, bc
-Description: Linux kernel headers for 6.18.67-dvbip-1006
+Suggests: make, bc, gcc, clang, lld, llvm
+Description: Linux kernel headers for 6.18.68-dvbip-1006
  This package provides kernel header files and AArch64 Kbuild host
- tools for building out-of-tree modules against Linux 6.18.67-dvbip-1006
+ tools for building out-of-tree modules against Linux 6.18.68-dvbip-1006
  (built with LLVM=1 CC=clang LD=ld.lld).
-Filename: pool/main/linux-headers-6.18.67-dvbip-1006_6.18.67-1_arm64.deb
-Size: 8832488
-MD5sum: 2710f9c7540124d1a076ced7a1415ae5
-SHA1: 4ec9d2b283ce959d34871a5892517821e4fc9d1d
-SHA256: f870226b07516fb96f2cdf740ea826580de46b3491cbdedf4f08d818183696bb
+Filename: pool/main/linux-headers-6.18.68-dvbip-1006_6.18.68-1_arm64.deb
+Size: 8835532
+MD5sum: 52666e0aaae6a90ccd5283637865909d
+SHA1: c38ef6a1f16275f5b19f9b832f156702da6371cd
+SHA256: 1f679064114e555296d83bbe6db74bb8d6e2f19be7492323c7166e2cfcda6bb2
 

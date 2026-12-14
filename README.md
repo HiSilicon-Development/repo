@@ -16,15 +16,13 @@ EOF
 sudo apt update
 ```
 
-## 2. 按机型安装/更新内核与固件
+## 2. 内核与固件更新（Debian 12 / 13 通用）
+
+- **新刷镜像**：出厂已预置 APT 源与对应机型内核包，直接执行 `sudo apt update && sudo apt upgrade` 即可自动升级。
+- **老镜像首次接入**：以前通过旧镜像或 `update.sh` 升级的机器，首次接入需按本机机型执行一次安装登记（以 `1006` 为例，之后就只需 `apt upgrade`）：
 
 ```bash
-# 根据你的机型五选一：
-#   dvbip-kernel-1001
-#   dvbip-kernel-1002
-#   dvbip-kernel-1004-mxl214
-#   dvbip-kernel-1004-r858
-#   dvbip-kernel-1006
+# 示例（可选机型：1001 / 1002 / 1004-mxl214 / 1004-r858 / 1006）：
 sudo apt install dvbip-kernel-1006
 ```
 
@@ -45,8 +43,8 @@ sudo apt install dvbip-kernel-1006
 | `dvbip-panel` | DVB-IP HDMI 电视前端 + Web 管理面板（端口 8080，含 Wi-Fi 软键盘管理） |
 | `dvbip-hivxe-ffmpeg` | HiVXE 硬件加速 FFmpeg 9.1 |
 | `dvbip-oscam` | OSCam（SCI + PCSC + libusb） |
-| `dvbip-kodi22` | Kodi 22 GBM（内置 `pvr.iptvsimple`、`pvr.hts`、`inputstream.adaptive`、`inputstream.ffmpegdirect` 与 `repository.dvbip`） |
-| `linux-headers-6.18.67-dvbip-<机型>` | 内核头文件（编译第三方驱动按需安装） |
+| `dvbip-kodi22` | Kodi 22 GBM（仅 Debian 13；内置 `pvr.iptvsimple`、`pvr.hts`、`inputstream.adaptive`、`inputstream.ffmpegdirect` 与 `repository.dvbip`） |
+| `linux-headers-6.18.68-dvbip-<机型>` | 内核头文件（编译第三方驱动按需安装） |
 
 ## 4. Kodi 22 在线二进制插件源（IPTV Simple / InputStream 等）
 
