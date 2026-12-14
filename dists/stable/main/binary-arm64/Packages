@@ -16,109 +16,109 @@ SHA1: 1147f519155e533affdb6e7d85e70cc7af682245
 SHA256: 2fcd3f2df11d0e4e4a57bfd00789a3f64899e411298a9aa1e1e1ce69fa4cffaf
 
 Package: dvbip-kernel-1001
-Version: 6.18.67-20261214-1
+Version: 6.18.67-20261214-2
 Architecture: arm64
 Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
-Installed-Size: 35552
+Installed-Size: 18026
 Protected: yes
-Depends: dvbip-firmware (>= 20261214-1), kmod
+Depends: dvbip-firmware (>= 20261214-2), kmod
 Conflicts: dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Replaces: dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Section: kernel
 Priority: optional
 Description: Linux 6.18.67 kernel image and modules for DVBIP-1001
- Installs /lib/modules/6.18.67-dvbip-1001 and safely flashes trustedcore.img to /dev/mmcblk0p4 with
- board verification, automatic pre-flash backup (dvbip-rollback), and
- SHA-256 readback verification.
-Filename: pool/main/dvbip-kernel-1001_6.18.67-20261214-1_arm64.deb
-Size: 10626984
-MD5sum: f669eaedd9d453d1285d51f6a19742de
-SHA1: e04ba30acf01a3d015a52b35f62909740b6e56a4
-SHA256: 6eed78709cdcd42c55c98daa35d4b68515cf1290703156e35524fede8fa186b9
+ Safely installs /lib/modules/6.18.67-dvbip-1001 without removing the running
+ kernel's modules and flashes trustedcore.img to /dev/mmcblk0p4 with board verification,
+ automatic pre-flash backup (dvbip-rollback), and SHA-256 readback check.
+Filename: pool/main/dvbip-kernel-1001_6.18.67-20261214-2_arm64.deb
+Size: 13153144
+MD5sum: bbf6e9c19f0dce621f8c02ae5f3e3d58
+SHA1: 56792a0ebcad48b0de14e54b2730f2f02a16446c
+SHA256: 4c2be743dba8b1cbcc09286cab6985ef7145fad3a526672f92e91fa4b1658b39
 
 Package: dvbip-kernel-1002
-Version: 6.18.67-20261214-1
+Version: 6.18.67-20261214-2
 Architecture: arm64
 Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
-Installed-Size: 41696
+Installed-Size: 24170
 Protected: yes
-Depends: dvbip-firmware (>= 20261214-1), kmod
+Depends: dvbip-firmware (>= 20261214-2), kmod
 Conflicts: dvbip-kernel-1001, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Replaces: dvbip-kernel-1001, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Section: kernel
 Priority: optional
 Description: Linux 6.18.67 kernel image and modules for DVBIP-1002
- Installs /lib/modules/6.18.67-dvbip-1002 and safely flashes kernel.p4.img to /dev/mmcblk0p4 with
- board verification, automatic pre-flash backup (dvbip-rollback), and
- SHA-256 readback verification.
-Filename: pool/main/dvbip-kernel-1002_6.18.67-20261214-1_arm64.deb
-Size: 10626064
-MD5sum: f6f8f118595bd39dc2266984db2a2252
-SHA1: 7ee0444082180d218abcf1570653097e887ca960
-SHA256: 0e05ef7c2c9ce6a369c2515257a112f6664e697565515a65cd5ab2c162a572b7
+ Safely installs /lib/modules/6.18.67-dvbip-1002 without removing the running
+ kernel's modules and flashes kernel.p4.img to /dev/mmcblk0p4 with board verification,
+ automatic pre-flash backup (dvbip-rollback), and SHA-256 readback check.
+Filename: pool/main/dvbip-kernel-1002_6.18.67-20261214-2_arm64.deb
+Size: 13155300
+MD5sum: b8dce2ab806f46cdc379a55ea9450697
+SHA1: 17262c93d699e8105d5998db85ada06f1cc64ff8
+SHA256: cfc803653248d29fa65229e69a119a86fb949e48f4bb18f180cabc62410110da
 
 Package: dvbip-kernel-1004-mxl214
-Version: 6.18.67-20261214-1
+Version: 6.18.67-20261214-2
 Architecture: arm64
 Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
-Installed-Size: 36646
+Installed-Size: 19072
 Protected: yes
-Depends: dvbip-firmware (>= 20261214-1), kmod
+Depends: dvbip-firmware (>= 20261214-2), kmod
 Conflicts: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Replaces: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Section: kernel
 Priority: optional
 Description: Linux 6.18.67 kernel image and modules for DVBIP-1004-mxl214
- Installs /lib/modules/6.18.67-dvbip-1004 and safely flashes recovery.img to /dev/mmcblk0p3 with
- board verification, automatic pre-flash backup (dvbip-rollback), and
- SHA-256 readback verification.
-Filename: pool/main/dvbip-kernel-1004-mxl214_6.18.67-20261214-1_arm64.deb
-Size: 10644548
-MD5sum: 6f6511465025345e8ea2b66ff13303f2
-SHA1: d1581271aa33238afac9ddcca462c96585522ed3
-SHA256: 246ea0b4ccfd25f2ea7022c04a1c097a2342314a15c4249e8604c0faf9955836
+ Safely installs /lib/modules/6.18.67-dvbip-1004 without removing the running
+ kernel's modules and flashes recovery.img to /dev/mmcblk0p3 with board verification,
+ automatic pre-flash backup (dvbip-rollback), and SHA-256 readback check.
+Filename: pool/main/dvbip-kernel-1004-mxl214_6.18.67-20261214-2_arm64.deb
+Size: 13174684
+MD5sum: bcf5e5e0258ec11e200bd6cdee8dc5ea
+SHA1: 474e9272999525cece2075558572025b49986754
+SHA256: fe479b09ab5f153c27d56c111f4ad1df47a1e57f9c81a56b71d3abee01264447
 
 Package: dvbip-kernel-1004-r858
-Version: 6.18.67-20261214-1
+Version: 6.18.67-20261214-2
 Architecture: arm64
 Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
-Installed-Size: 36646
+Installed-Size: 19072
 Protected: yes
-Depends: dvbip-firmware (>= 20261214-1), kmod
+Depends: dvbip-firmware (>= 20261214-2), kmod
 Conflicts: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1006
 Replaces: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1006
 Section: kernel
 Priority: optional
 Description: Linux 6.18.67 kernel image and modules for DVBIP-1004-r858
- Installs /lib/modules/6.18.67-dvbip-1004 and safely flashes recovery.img to /dev/mmcblk0p3 with
- board verification, automatic pre-flash backup (dvbip-rollback), and
- SHA-256 readback verification.
-Filename: pool/main/dvbip-kernel-1004-r858_6.18.67-20261214-1_arm64.deb
-Size: 10643192
-MD5sum: 972dc3ffd0039a6408771c2d489c778b
-SHA1: 7e48ba2ae3d3cdfb007afecb8ee26d6012b330ec
-SHA256: 34d420adfe017804e38d9420d107510214b1f772cb08e4873bd66138ce72eba6
+ Safely installs /lib/modules/6.18.67-dvbip-1004 without removing the running
+ kernel's modules and flashes recovery.img to /dev/mmcblk0p3 with board verification,
+ automatic pre-flash backup (dvbip-rollback), and SHA-256 readback check.
+Filename: pool/main/dvbip-kernel-1004-r858_6.18.67-20261214-2_arm64.deb
+Size: 13174012
+MD5sum: ac34534c5b4d2429853136c7eb098171
+SHA1: 334e7f34f35a19ebf83fded949f47fbac084a19f
+SHA256: 70459da7579e17bc392732ec4c1d94442a515c935786dbc950cea05ff9ede902
 
 Package: dvbip-kernel-1006
-Version: 6.18.67-20261214-1
+Version: 6.18.67-20261214-2
 Architecture: arm64
 Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
-Installed-Size: 35552
+Installed-Size: 18026
 Protected: yes
-Depends: dvbip-firmware (>= 20261214-1), kmod
+Depends: dvbip-firmware (>= 20261214-2), kmod
 Conflicts: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858
 Replaces: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858
 Section: kernel
 Priority: optional
 Description: Linux 6.18.67 kernel image and modules for DVBIP-1006
- Installs /lib/modules/6.18.67-dvbip-1006 and safely flashes trustedcore.img to /dev/mmcblk0p4 with
- board verification, automatic pre-flash backup (dvbip-rollback), and
- SHA-256 readback verification.
-Filename: pool/main/dvbip-kernel-1006_6.18.67-20261214-1_arm64.deb
-Size: 10626880
-MD5sum: d5a765fafc2e8139c81f2f6cddba71a4
-SHA1: 0303c891f229017405c8b78eb1d07e5324438cd3
-SHA256: 89ad33a90c92a3981467ec9354ca25367ed0f42d93bb13cd45e1b86ae444dd5f
+ Safely installs /lib/modules/6.18.67-dvbip-1006 without removing the running
+ kernel's modules and flashes trustedcore.img to /dev/mmcblk0p4 with board verification,
+ automatic pre-flash backup (dvbip-rollback), and SHA-256 readback check.
+Filename: pool/main/dvbip-kernel-1006_6.18.67-20261214-2_arm64.deb
+Size: 13154488
+MD5sum: 9906504b5ab85fdebae9c3fdaa562b2c
+SHA1: c82097da9ea266cc44ba1cc65486817c505a6f01
+SHA256: ea999c83bb22324484f583668b6f6d4e2b043c6da4c2007f4500abb2faa9cfc8
 
 Package: dvbip-kodi22
 Version: 22.0-20261214-2

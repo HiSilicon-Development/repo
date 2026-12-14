@@ -5,38 +5,38 @@ Origin: HiSilicon-Development
 Label: DVB-IP APT Repository
 Suite: stable
 Codename: stable
-Date: Mon, 14 Dec 2026 12:00:00 UTC
+Date: Mon, 14 Dec 2026 12:54:12 UTC
 Architectures: arm64 all
 Components: main
 Description: DVB-IP Linux ARM64 Kernel, Firmware, Panel and Media APT Repository
 MD5Sum:
- dac90fdb97d5d61386f0085ee492baf9              674 main/binary-all/Packages
- ea9b3ea998a81538d6ed92aa90557aa8              466 main/binary-all/Packages.gz
- e4589cc0232d7a602af972576f2b29dc            10557 main/binary-arm64/Packages
- 1f81e0c8955fd9e011b39e5a88f9c8d0             2815 main/binary-arm64/Packages.gz
+ 71ecb384062aea086aa32e24c2294749              674 main/binary-all/Packages
+ 4fe7fcd8d49502290462cdb64111ac2a              470 main/binary-all/Packages.gz
+ f2ecf83e5b6116f3c45e0149ecbe4c4f            10752 main/binary-arm64/Packages
+ d8bf46af378181cf0ef172b583b08d3c             2849 main/binary-arm64/Packages.gz
 SHA1:
- db7a61201d5071c3d616984fdaa107e2cda6a6a1              674 main/binary-all/Packages
- 2183b7c132e7ce2759834940e90beec6aab860eb              466 main/binary-all/Packages.gz
- 14a15d1568b11577ed228900be4f1da87453e34f            10557 main/binary-arm64/Packages
- 1a4b61e8cf74cff600b0508ed59a26cf993e89b1             2815 main/binary-arm64/Packages.gz
+ f573907d724bea0677463dd774a2a7aa439c498e              674 main/binary-all/Packages
+ f150fba04bff5fa5f70189b3525a5732fe42a956              470 main/binary-all/Packages.gz
+ ee94456be06ff4bde32705090b5b46136a06a001            10752 main/binary-arm64/Packages
+ 69c257ae5a4029bc4a018613827dbb2aec42a0b4             2849 main/binary-arm64/Packages.gz
 SHA256:
- 1e7372311afbbc3fd17e7d711b7791c6e327519c9f7c64ba8ae89dc1610269b5              674 main/binary-all/Packages
- 5f198a842a43508dd3012895e2e66038be5d865f2b998da9206a0ea598e003f4              466 main/binary-all/Packages.gz
- 736af5292e40f5a6d222e5282cce08cfeefe3aa77f24e76fad2c83ddc0eaa727            10557 main/binary-arm64/Packages
- 998c171e37f32bc985239ef54067eae555fcbe4b2850a2938c8adc060aa2d370             2815 main/binary-arm64/Packages.gz
+ f5b236e41ce25c19bcf5ac97553a700e3d3e83334dd07c7580c8a4e030de3d01              674 main/binary-all/Packages
+ 20656d4a89f81956b5628c7514ccadcb473f3d7d431d9d688579f7604183b939              470 main/binary-all/Packages.gz
+ 0d0f61806c54d21ce7587a5c1dde10b8203d110b4c766ae626db1e3330edddf0            10752 main/binary-arm64/Packages
+ c3489942cba6665314ff0ceda7aed323b62fede6336f82da73e9f77c51fdcf53             2849 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEJdDARA+BWWCLmh7uOG5xmsF6vZMFAmsf2kAACgkQOG5xmsF6
-vZMRGA/8DGE+h8/DLjyj+zmaPzrza1jK6cqAsSRYOAo5NGfnbsDjhgJCVPzieREu
-eoAsdtq+D8I+wumqShx9mQiU/lFgIxCo0pLP4f9mmtk3UKZ34x7byNAcQUV50SiQ
-AF7WWTxMjbKlJ73WQfW8dBewJwzB/w+n/L2go7JvbbVNFyoZgTo0LBkDN+5m/38l
-U404UVUxMtIrpZzHWyzfDRxNiTz3yqkwtieqjzFnhf7WG4p0wGBs7bkBXwSDl0Ce
-dsPaAruBvUP9gW+Nuzh4bFiQWkZBxU19M9VL1s8UOl47CTBYPVzxe3R/kMsDNxPv
-pHbKSEH01dK+UbA0Lq+huNh6TNEorBid8i/cm2za2A7O3lLSUqeEM/N+PrfmPlvI
-BKUT9XtatJFvkKyu9suffNjjzXxANcuAlBPs0jZTdV2xYXgLchwOCSxPRIUqriKE
-/gwhPvIsBvKju2MGwjNUusPPC0qCMRDcDg/cHqDBM9uI92HkHcUB1va4YmpbG64q
-KTwMsrCGWiMpa7vqsQVJnAfG6EFlA2jNHYYQ3+9w9C28m/z6aS/4NF0tT8EIJft1
-Zwaor1KR78tGiU6DcEyKtu4nX65Rp4dFzc+NCkCF9iJVoBCSEJ0q0ctnm7K6ouSD
-sBq4MUBew/926/lp8yinClpAl/lTiNw7QC9D8bx/TaI1AgweISk=
-=v2sK
+iQIzBAEBCgAdFiEEJdDARA+BWWCLmh7uOG5xmsF6vZMFAmsf5vQACgkQOG5xmsF6
+vZOKBxAAmK6G9qcnVII9MKBY0E7y3RO6gZY8aC+4ki28KIVQ5nezFTEd7y/BbN3l
+HzYe0Aod1+mzj8c0rBXT3TsyOUoK3fNxoI/lRIipdLyxrasxpLF2DMApiuDlqjKA
+ZUGSgubRAaNYzK/fICee/QNeTJe4NLhBqmQlOCEJh++HQMncl8En4ywRo6TJs1Lu
+oXpVuQE0bml6c8l/DT8nseD+NjWUhdtksYdqQ05k3s1np0YDxR1bN8Qjn6ASpO7S
+HCuSur+ADhdtA3bhnbtknZ8AXETXLbAS5Jei2kSEj4MFs7mzb+hsF9YZW8LzNYfx
+Sm2OpHLPpS+V14Cwh8QpXOWcBmhOwZVQac/jvuy3/ptjEFQpuSYtlrz6DQiqyl9I
+TlZTm724tQq8Z5kFEMfYCs5wVprzMHV1cmQ+aQmuyeYJprHCJ0xPenD8GJMvJPLu
+q/1rvoueX0VcbdINDWzJL5sWK9BsgTc6PytU1T4sUknHiUj9BoR/eBs6eGb40r5c
+4TsZr1M3Exg3Fnn8lqLAknCirU1dCj0hzTg+MImYc9Uv6fG/TWFUTJbqBcaaGpGn
+7fC2z5mbfWM9pGqQJ9THLA6D8dtP2NInvDah7qw08MthrzFbzGKXQ2FeLfkhplAo
+nSiYwY76lqM7SUrIQzRlonaYB6cONGZ2xEoo/SK31WYeTwCszFI=
+=NNaK
 -----END PGP SIGNATURE-----
