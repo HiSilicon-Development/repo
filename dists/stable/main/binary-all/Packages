@@ -1,0 +1,17 @@
+Package: dvbip-firmware
+Version: 20261214-1
+Architecture: all
+Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
+Installed-Size: 291
+Section: kernel
+Priority: optional
+Description: DVB-IP hardware firmware bundle and kernel rollback utility
+ Provides DVB tuner/demodulator, Wi-Fi, and regulatory firmware under
+ /lib/firmware along with the dvbip-rollback kernel recovery tool and
+ Debian generic kernel APT pin protection.
+Filename: pool/main/dvbip-firmware_20261214-1_all.deb
+Size: 196184
+MD5sum: 65257ec5c7b05ff07ecd99baee158e09
+SHA1: 24c89dacfa2ff1deb4d5232607573971ca53292b
+SHA256: ffcb1fee3279fa68d1e51fd94cb6e890e580c1cee5551fd7295ec1cbce064e18
+

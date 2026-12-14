@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><title>DVB-IP APT Repository</title>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:48px auto;padding:0 16px;line-height:1.6}pre{background:#111827;color:#e5e7eb;padding:14px;border-radius:8px;overflow:auto}</style>
+<h1>DVB-IP Debian APT Repository</h1>
+<p>GPG-signed Debian ARM64 APT repository for DVBIP-1001/1002/1004/1006.</p>
+<pre>curl -fsSL https://hisilicon-development.github.io/apt/dvbip-archive-keyring.gpg | sudo tee /usr/share/keyrings/dvbip-archive-keyring.gpg >/dev/null
+cat &lt;&lt;'EOF' | sudo tee /etc/apt/sources.list.d/dvbip.sources >/dev/null
+Types: deb
+URIs: https://hisilicon-development.github.io/apt
+Suites: stable
+Components: main
+Signed-By: /usr/share/keyrings/dvbip-archive-keyring.gpg
+EOF
+sudo apt update</pre>
+<p>See <a href="https://github.com/HiSilicon-Development/apt">GitHub README</a> for full package list and rollback instructions.</p>

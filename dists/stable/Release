@@ -1,0 +1,23 @@
+Origin: HiSilicon-Development
+Label: DVB-IP APT Repository
+Suite: stable
+Codename: stable
+Date: Mon, 14 Dec 2026 11:44:53 UTC
+Architectures: arm64 all
+Components: main
+Description: DVB-IP Linux ARM64 Kernel, Firmware, Panel and Media APT Repository
+MD5Sum:
+ dac90fdb97d5d61386f0085ee492baf9              674 main/binary-all/Packages
+ 245f30d6b8e3f90a2ec4087fc455ef13              466 main/binary-all/Packages.gz
+ 7bcba0c1bee671a7b6043b815be617ed            10557 main/binary-arm64/Packages
+ a059a7860715820b1f4fefc9e6cb39ef             2813 main/binary-arm64/Packages.gz
+SHA1:
+ db7a61201d5071c3d616984fdaa107e2cda6a6a1              674 main/binary-all/Packages
+ 0ca88924410e1cbb41141a930895bd98200a8e4e              466 main/binary-all/Packages.gz
+ 50e7a9f0ceb847348b7120e029c6a4d1ce6f72ac            10557 main/binary-arm64/Packages
+ 28cc00df9097c8b10150c56281a9df7aba9ab352             2813 main/binary-arm64/Packages.gz
+SHA256:
+ 1e7372311afbbc3fd17e7d711b7791c6e327519c9f7c64ba8ae89dc1610269b5              674 main/binary-all/Packages
+ 983bafd245ea9a9b765a1a26f05cbea859527a16ab800c7349fd6b963e16e1d6              466 main/binary-all/Packages.gz
+ beb993105ad6f15f06207ae228627a8bc1dd23252e8c357c709989d6473849e1            10557 main/binary-arm64/Packages
+ 8cb912c5aac62f63296428e3219319e43eef697037e4978cc8e6430d52e23864             2813 main/binary-arm64/Packages.gz
