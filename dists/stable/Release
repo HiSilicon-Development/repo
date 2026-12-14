@@ -2,22 +2,22 @@ Origin: HiSilicon-Development
 Label: DVB-IP APT Repository
 Suite: stable
 Codename: stable
-Date: Mon, 14 Dec 2026 12:54:12 UTC
+Date: Mon, 14 Dec 2026 13:14:46 UTC
 Architectures: arm64 all
 Components: main
 Description: DVB-IP Linux ARM64 Kernel, Firmware, Panel and Media APT Repository
 MD5Sum:
  71ecb384062aea086aa32e24c2294749              674 main/binary-all/Packages
- 4fe7fcd8d49502290462cdb64111ac2a              470 main/binary-all/Packages.gz
- f2ecf83e5b6116f3c45e0149ecbe4c4f            10752 main/binary-arm64/Packages
- d8bf46af378181cf0ef172b583b08d3c             2849 main/binary-arm64/Packages.gz
+ 7f06dc8a71de2319d65685e14e397d25              470 main/binary-all/Packages.gz
+ 66ced8ef10686dc6aaf47292f5e1297d            10883 main/binary-arm64/Packages
+ ccb5845f3d52b18c577a30410cca066f             2927 main/binary-arm64/Packages.gz
 SHA1:
  f573907d724bea0677463dd774a2a7aa439c498e              674 main/binary-all/Packages
- f150fba04bff5fa5f70189b3525a5732fe42a956              470 main/binary-all/Packages.gz
- ee94456be06ff4bde32705090b5b46136a06a001            10752 main/binary-arm64/Packages
- 69c257ae5a4029bc4a018613827dbb2aec42a0b4             2849 main/binary-arm64/Packages.gz
+ 70892af5944780e4c20f6b86e5223fb44b7e17b2              470 main/binary-all/Packages.gz
+ 7e2f7663e5cbd3da417d3c7fa7181de588e210f7            10883 main/binary-arm64/Packages
+ 20f6720b7ed18174ebbeb055b8898e28303d1283             2927 main/binary-arm64/Packages.gz
 SHA256:
  f5b236e41ce25c19bcf5ac97553a700e3d3e83334dd07c7580c8a4e030de3d01              674 main/binary-all/Packages
- 20656d4a89f81956b5628c7514ccadcb473f3d7d431d9d688579f7604183b939              470 main/binary-all/Packages.gz
- 0d0f61806c54d21ce7587a5c1dde10b8203d110b4c766ae626db1e3330edddf0            10752 main/binary-arm64/Packages
- c3489942cba6665314ff0ceda7aed323b62fede6336f82da73e9f77c51fdcf53             2849 main/binary-arm64/Packages.gz
+ 49464b19426dca170666e4238e0519d819038d01a472604ef113cc5f4caad0e9              470 main/binary-all/Packages.gz
+ d8aa33e5d5dbf080acf503fabcbcc6fb34215d8d9065b6fa08d2ff630ff02db7            10883 main/binary-arm64/Packages
+ 278db614cba6b03b2ab037f51dffd383abd5fb4a5c306fc8cd689a7b8a5ea405             2927 main/binary-arm64/Packages.gz

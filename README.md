@@ -5,10 +5,10 @@
 ## 1. 添加 APT 源（老用户首次配置，复制执行即可）
 
 ```bash
-curl -fsSL https://hisilicon-development.github.io/apt/dvbip-archive-keyring.gpg | sudo tee /usr/share/keyrings/dvbip-archive-keyring.gpg >/dev/null
+curl -fsSL https://hisilicon-development.github.io/repo/dvbip-archive-keyring.gpg | sudo tee /usr/share/keyrings/dvbip-archive-keyring.gpg >/dev/null
 cat <<'EOF' | sudo tee /etc/apt/sources.list.d/dvbip.sources >/dev/null
 Types: deb
-URIs: https://hisilicon-development.github.io/apt
+URIs: https://hisilicon-development.github.io/repo
 Suites: stable
 Components: main
 Signed-By: /usr/share/keyrings/dvbip-archive-keyring.gpg
@@ -61,7 +61,6 @@ sudo apt install dvbip-kernel-1006
 
 ### 已刷机用户在 Kodi 界面内安装方法
 1. 在 Kodi 中打开未知来源：**设置 → 系统 → 插件 → 打开「未知来源」**。
-2. 下载 [`kodi-addons/repository.dvbip-1.0.0.zip`](https://hisilicon-development.github.io/apt/kodi-addons/repository.dvbip-1.0.0.zip)（放到 U 盘或 SMB 共享目录）。
+2. 下载 [`kodi-addons/repository.dvbip-1.0.0.zip`](https://hisilicon-development.github.io/repo/kodi-addons/repository.dvbip-1.0.0.zip)（放到 U 盘或 SMB 共享目录）。
 3. 在 Kodi 中选择 **插件 → 从 ZIP 文件安装**，选中 `repository.dvbip-1.0.0.zip`。
 4. 随后进入 **从库安装 → DVB-IP Linux ARM64 Add-on Repository**，即可在线安装与自动更新上述二进制插件（新安装的 `dvbip-kodi22` 已默认内置该源与全部 4 个插件）。
-

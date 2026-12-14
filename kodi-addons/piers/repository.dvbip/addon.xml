@@ -8,10 +8,10 @@
   </requires>
   <extension point="xbmc.addon.repository" name="DVB-IP Linux ARM64 Add-on Repository">
     <dir>
-      <info compressed="true">https://hisilicon-development.github.io/apt/kodi-addons/piers/addons.xml.gz</info>
-      <checksum verify="sha256">https://hisilicon-development.github.io/apt/kodi-addons/piers/addons.xml.gz.sha256</checksum>
-      <datadir zip="true">https://hisilicon-development.github.io/apt/kodi-addons/piers</datadir>
-      <artdir>https://hisilicon-development.github.io/apt/kodi-addons/piers</artdir>
+      <info compressed="true">https://hisilicon-development.github.io/repo/kodi-addons/piers/addons.xml.gz</info>
+      <checksum verify="sha256">https://hisilicon-development.github.io/repo/kodi-addons/piers/addons.xml.gz.sha256</checksum>
+      <datadir zip="true">https://hisilicon-development.github.io/repo/kodi-addons/piers</datadir>
+      <artdir>https://hisilicon-development.github.io/repo/kodi-addons/piers</artdir>
       <hashes>sha256</hashes>
     </dir>
   </extension>

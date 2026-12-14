@@ -10,10 +10,10 @@ Description: HiVXE hardware-accelerated FFmpeg 9.1 for DVB-IP ARM64
  companion libraries (/usr/local/lib/hivxe-ffmpeg) with HiSilicon
  V4L2-Request and HiVXE hardware encode/decode support.
 Filename: pool/main/dvbip-hivxe-ffmpeg_9.1-20261214-1_arm64.deb
-Size: 3217216
-MD5sum: 4b330d0e4be4301cf6ac093f0e23194b
-SHA1: 1147f519155e533affdb6e7d85e70cc7af682245
-SHA256: 2fcd3f2df11d0e4e4a57bfd00789a3f64899e411298a9aa1e1e1ce69fa4cffaf
+Size: 3217748
+MD5sum: a44a9dd5750b2015e8e6ff5e29de2312
+SHA1: 64cbfee655b456ef729b8705c8ea1ff1bd6c5df0
+SHA256: 62653dfc4bce7585f489da8665f38e83e6d7773e1937752b8dbba33a3403198c
 
 Package: dvbip-kernel-1001
 Version: 6.18.67-20261214-2
@@ -121,55 +121,56 @@ SHA1: c82097da9ea266cc44ba1cc65486817c505a6f01
 SHA256: ea999c83bb22324484f583668b6f6d4e2b043c6da4c2007f4500abb2faa9cfc8
 
 Package: dvbip-kodi22
-Version: 22.0-20261214-2
+Version: 22.0-20261214-3
 Architecture: arm64
 Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
-Installed-Size: 112297
+Installed-Size: 112300
 Section: video
 Priority: optional
-Description: Kodi 22 (Piers) GBM ARM64 with V4L2-Request, PVR and InputStream add-ons
- Self-contained Kodi 22 build for Debian 13 ARM64 with pvr.iptvsimple,
- pvr.hts, inputstream.adaptive, inputstream.ffmpegdirect, and
- repository.dvbip pre-installed.
-Filename: pool/main/dvbip-kodi22_22.0-20261214-2_arm64.deb
-Size: 39733876
-MD5sum: 0dd960f104006bc4470aeb54aed8ce2a
-SHA1: d6a18f3b0eaf94bda464d0ca5d80f63c2b310051
-SHA256: a495e74849ab6678a933c78b2f7462ec29b39d55ffc0e5e10d1d3784575f9802
+Description: Kodi 22 (Piers) GBM ARM64 with V4L2-Request, PVR, InputStream and systemd service
+ Self-contained Kodi 22 build for Debian 13 ARM64 with kodi.service,
+ ALSA HDMI passthrough config, pvr.iptvsimple, pvr.hts,
+ inputstream.adaptive, inputstream.ffmpegdirect, and repository.dvbip.
+Filename: pool/main/dvbip-kodi22_22.0-20261214-3_arm64.deb
+Size: 39729596
+MD5sum: 4e6d1333f54814029c7ac6f7970366ce
+SHA1: 9102341980345a1c7db2adbdbe25dea8a6c0717d
+SHA256: 7c20b21f91a65a3f956a17698893c988f6e431bc58335f7818be836cc10bf1b3
 
 Package: dvbip-oscam
-Version: 11900-20261214-1
+Version: 11900-20261214-2
 Architecture: arm64
 Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
-Installed-Size: 1422
+Installed-Size: 1424
 Depends: libpcsclite1, libusb-1.0-0
 Section: video
 Priority: optional
-Description: OSCam ARM64 with internal SCI, PCSC and libusb support
- Pre-built OSCam binary (/usr/local/bin/oscam) for DVB-IP Linux ARM64.
-Filename: pool/main/dvbip-oscam_11900-20261214-1_arm64.deb
-Size: 627132
-MD5sum: 36412098fe19bba292f423d845b5e30a
-SHA1: e33a6276478e9ae169b7c1240dd2aa1f44cbaf21
-SHA256: bd02e454475a5c2708779163420d8bfa61f6630a9fcbb86ad623d4718464915d
+Description: OSCam ARM64 with internal SCI, PCSC, libusb and systemd service
+ Pre-built OSCam binary (/usr/local/bin/oscam), oscam.service, and
+ non-overwriting default configuration files for DVB-IP Linux ARM64.
+Filename: pool/main/dvbip-oscam_11900-20261214-2_arm64.deb
+Size: 628424
+MD5sum: a75ea45e375c0844fb1154db1cf73bd5
+SHA1: 512994f69802cc0df10da704624cf33285ef94a6
+SHA256: 07c73105e037e4bf17658b9d4400c9d763b3e8471cc31c0daef1c42f66cb6912
 
 Package: dvbip-panel
-Version: 20261214-2
+Version: 20261214-3
 Architecture: arm64
 Maintainer: HiSilicon-Development <apt@hisilicon-development.github.io>
-Installed-Size: 305
+Installed-Size: 312
 Depends: python3, python3-aiohttp, python3-pil, python3-evdev, fonts-wqy-zenhei, network-manager, wpasupplicant
 Section: admin
 Priority: optional
 Description: DVB-IP native HDMI TV console and Web management panel
  Unified HDMI DRM/KMS TV frontend and port 8080 Web console with
- Wi-Fi management, on-screen soft keyboard, virtual remote, EDID/HDMI
- control, DVB tuner monitoring, and Kodi fallback support.
-Filename: pool/main/dvbip-panel_20261214-2_arm64.deb
-Size: 68160
-MD5sum: 926c59d7979adf91a8f3ff877f6f8fc1
-SHA1: a8ade71d0c1d345767f77e3ec7a9ca2c4a140f1e
-SHA256: 8b1ef1b22e8a4e46f8f86f9c60f89b60355f13b18fb680056b87e673d288ce71
+ Wi-Fi management, on-screen soft keyboard, static IP numeric keypad,
+ virtual remote, EDID/HDMI control, DVB tuner monitoring, and Kodi fallback.
+Filename: pool/main/dvbip-panel_20261214-3_arm64.deb
+Size: 69072
+MD5sum: 5177f344489af2934bf5785bb25b4974
+SHA1: 089bdf5e7371f4a30a73d52a2074864c8326dccc
+SHA256: 88c3313939955e71b6e5a07f3344795e8ec7644b432571a1487bda1663d40122
 
 Package: linux-headers-6.18.67-dvbip-1001
 Version: 6.18.67-1
