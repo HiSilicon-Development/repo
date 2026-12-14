@@ -47,3 +47,21 @@ sudo apt install dvbip-kernel-1006
 | `dvbip-oscam` | OSCam（SCI + PCSC + libusb） |
 | `dvbip-kodi22` | Kodi 22 GBM（内置 `pvr.iptvsimple`、`pvr.hts`、`inputstream.adaptive`、`inputstream.ffmpegdirect` 与 `repository.dvbip`） |
 | `linux-headers-6.18.67-dvbip-<机型>` | 内核头文件（编译第三方驱动按需安装） |
+
+## 4. Kodi 22 在线二进制插件源（IPTV Simple / InputStream 等）
+
+由于 Kodi 官方插件源不在 Linux 平台分发编译好的 `.so` 二进制插件，本仓库同时托管了与 `dvbip-kodi22` ABI 完全匹配的 ARM64 二进制插件在线源（位于 `kodi-addons/piers/`）：
+
+| 插件 ID | 说明 | 当前版本 |
+|---|---|---|
+| `pvr.iptvsimple` | IPTV Simple Client（M3U 直播源 / EPG / 回看） | `22.7.1` |
+| `pvr.hts` | TvHeadend HTSP Client | `22.9.8` |
+| `inputstream.adaptive` | HLS / DASH 自适应流输入插件 | `22.3.24` |
+| `inputstream.ffmpegdirect` | FFmpeg Direct 输入插件（IPTV 回看 / 特殊流） | `22.2.12` |
+
+### 已刷机用户在 Kodi 界面内安装方法
+1. 在 Kodi 中打开未知来源：**设置 → 系统 → 插件 → 打开「未知来源」**。
+2. 下载 [`kodi-addons/repository.dvbip-1.0.0.zip`](https://hisilicon-development.github.io/apt/kodi-addons/repository.dvbip-1.0.0.zip)（放到 U 盘或 SMB 共享目录）。
+3. 在 Kodi 中选择 **插件 → 从 ZIP 文件安装**，选中 `repository.dvbip-1.0.0.zip`。
+4. 随后进入 **从库安装 → DVB-IP Linux ARM64 Add-on Repository**，即可在线安装与自动更新上述二进制插件（新安装的 `dvbip-kodi22` 已默认内置该源与全部 4 个插件）。
+

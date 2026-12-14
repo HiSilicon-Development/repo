@@ -132,10 +132,10 @@ Description: Kodi 22 (Piers) GBM ARM64 with V4L2-Request, PVR and InputStream ad
  pvr.hts, inputstream.adaptive, inputstream.ffmpegdirect, and
  repository.dvbip pre-installed.
 Filename: pool/main/dvbip-kodi22_22.0-20261214-2_arm64.deb
-Size: 39731936
-MD5sum: 5cad20cdfc83b186c535db0ee8274bd0
-SHA1: 6073914e8e059d7298d7937a7a6bb496a91528ab
-SHA256: 8567d9c27d6201f26c626247198e5d9de177672078c3a3a8f1db677ab41581f9
+Size: 39733876
+MD5sum: 0dd960f104006bc4470aeb54aed8ce2a
+SHA1: d6a18f3b0eaf94bda464d0ca5d80f63c2b310051
+SHA256: a495e74849ab6678a933c78b2f7462ec29b39d55ffc0e5e10d1d3784575f9802
 
 Package: dvbip-oscam
 Version: 11900-20261214-1
