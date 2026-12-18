@@ -162,10 +162,10 @@ SHA1: 94a619c2c220fbf18b87e355b87f1c6fda329eb7
 SHA256: 9c81e15934adc39947410a0143b8f8baff1463fde43f1d49220cf2775fef14a8
 
 Package: dvbip-panel
-Version: 20261214-4
+Version: 20261214-5
 Architecture: arm64
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
-Installed-Size: 504
+Installed-Size: 548
 Depends: python3, python3-aiohttp, python3-pil, python3-evdev, fonts-wqy-zenhei, network-manager, wpasupplicant
 Section: admin
 Priority: optional
@@ -173,12 +173,13 @@ Description: DVB-IP native HDMI TV console and Web management panel
  Unified HDMI DRM/KMS TV frontend and port 8080 Web console with
  responsive mobile/desktop UI, Wi-Fi management, USB capture streaming,
  lossless HLS slicing, HiSilicon hardware transcoding, Web terminal,
- virtual remote, EDID/HDMI control, DVB tuner monitoring, and Kodi fallback.
-Filename: pool/main/dvbip-panel_20261214-4_arm64.deb
-Size: 111340
-MD5sum: 1794e8b40ec986c88226898bb0e0b199
-SHA1: e24d6c49d65452bd420394788ced2cb1293df798
-SHA256: 331bac1d5939fe83a36c3baf5c3d8bbc49069b1d6175f82fd746e70e63aa2c7f
+ sanitized support diagnostics export, virtual remote, EDID/HDMI control,
+ DVB tuner monitoring, and Kodi fallback.
+Filename: pool/main/dvbip-panel_20261214-5_arm64.deb
+Size: 120872
+MD5sum: 0b0dedcb02df6fc3540da45dd0056436
+SHA1: dcdb40079d2ab8a8a5db0116843f2469ef291b1a
+SHA256: 18c4bbcf0e291d030f034607e4d3a4cf77a5d6300bf4ede5179a8d60d4ecfcdf
 
 Package: linux-headers-6.18.68-dvbip-1001
 Version: 6.18.68-1
