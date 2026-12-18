@@ -5,38 +5,38 @@ Origin: HiSilicon-Development
 Label: DVB-IP APT Repository
 Suite: stable
 Codename: stable
-Date: Mon, 14 Dec 2026 14:22:10 UTC
+Date: Fri, 18 Dec 2026 06:16:39 UTC
 Architectures: arm64 all
 Components: main
 Description: DVB-IP Linux ARM64 Kernel, Firmware, Panel and Media APT Repository
 MD5Sum:
  9fb64bafea2b5be848038cda8bb75435              745 main/binary-all/Packages
- 9a5b4f61797580bdaeadb3d43a3b2b81              512 main/binary-all/Packages.gz
- 0991e7efba9613c1df801138837e5e22            11849 main/binary-arm64/Packages
- 9e21cf1312b77f80180f75ae6033795e             3208 main/binary-arm64/Packages.gz
+ f6f339835167740c61c56fe1da4b7eff              512 main/binary-all/Packages.gz
+ a20d3295b1fbd20d5d2bfaffb0c72a45            11921 main/binary-arm64/Packages
+ 0b1a5cf69d8e0041f0aeb2e7465bc7b0             3242 main/binary-arm64/Packages.gz
 SHA1:
  31b0e9dcede5c5557973ad3030e03fc5b134f000              745 main/binary-all/Packages
- 852c8f962d2b9188b00b9c8f4f15673ecaec6657              512 main/binary-all/Packages.gz
- 4e422f01ecf19b805946fa7da565ce0a5be8a29c            11849 main/binary-arm64/Packages
- 7ec07e5ee783a7479aebbe1b95186d327dacf477             3208 main/binary-arm64/Packages.gz
+ 0b66722bb2b2161d2f3a09278bf8c3d7e2fe2574              512 main/binary-all/Packages.gz
+ 5f37c4d8767e7d9eda122bf4bf6e89739f0fd613            11921 main/binary-arm64/Packages
+ 4dd755a6d2971c8db31e6320ed144a0d2beb0eaa             3242 main/binary-arm64/Packages.gz
 SHA256:
  a2f7a2921fd50e5f60cd50aff7b47d40212fa5a14cfd8c287842d48041be1711              745 main/binary-all/Packages
- 13e38f5dfd3714e8957ffd24817a08d950e7cf16e7e455287632198179d23d5d              512 main/binary-all/Packages.gz
- dd85818a48206da30f78a5bed9058a7bd7880d38d5b7e143eeb8bcfcfd5a1bee            11849 main/binary-arm64/Packages
- f7008298185026e585f04096b0f50a6cbc57276d29cea314033bbd2887af681b             3208 main/binary-arm64/Packages.gz
+ c4424b7512a7e29692ed134afb291bb8d1b3bf34ff942e132410434afff09499              512 main/binary-all/Packages.gz
+ 6ecca504053c891e5bf1f8cbfd645cd26104bcbae43904a8e771594a39bbface            11921 main/binary-arm64/Packages
+ 00b84c75f579b9126d508197ba9839a4b3b10af2bc1b643b46c810427a4bda19             3242 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEJdDARA+BWWCLmh7uOG5xmsF6vZMFAmsf+5IACgkQOG5xmsF6
-vZOjxw/9EuPzIophDIp0Jafy3JGArcgT+akj8SHTYfNVQvrccurw1wpIWD7/OggD
-gEyr35yZ2bGwmwfjSV7XwXxN9BybqVCVHKBEFkW2OzuCPz8SD62KyybDpDn0MJOj
-9wZ+/DLNVjHUyceesBev/ngnciUjJmMN7kRZSzlKMY6l5nd+xI1JRe/CNIAaxqm1
-GE1dynfPzyXbZgFjPITuIAWmrtZ6sVHXSW5sgXXlQP9v/K5rw8UhdcHXzJvg/tam
-WqtnT1SFzJ1PoZMMdFsTrZwgQhp4eHiwCsmuq27icepl8YHc17dQHIS3FmZeClNX
-6jpD6EbE0psPW1keERz3/MJi2PqGgrJGxhY/UC+4FBCOcVc+zROjBKoWC5Y8Xlq2
-7HK+CpsByRZY41lvA89HDQ5KdZa48l2VxZOlulkky5QLfva4zyN/6m/g2VGS2ysP
-Kpr9RNJIWmQgR0JZ/pfxBRVygyIWGRcGdxvBa5CxFFHuKKsawAzb+citrrAIfglG
-CHwiHGJQ5hvSbPcOnMED5JRQBfFBD/NHYAVXZgDxDuIQObdeqe9IxGOPiOy3NriU
-4MIs8kqvRHsExEhR7lsppHM6iv4LPzWKFr0YJ+cpvIIXebpOxza1H8adqUj8k7ZJ
-+QjJ4QbcVuuUfzPU65BkPvmW1LzD1cplU3ctZZNdj+OizeebPIE=
-=tCpP
+iQIzBAEBCgAdFiEEJdDARA+BWWCLmh7uOG5xmsF6vZMFAmskz8cACgkQOG5xmsF6
+vZNEyQ/+INo5KGxlYWuK2vz1GdIBrJ3tAvfozaUiwHZBN64q1cGVqPsfD4GTYXnH
+KeI3wr6sJt8msgiXdmw7DOCMvHRQmMFHapYiikloVdWb42VuKGZ23df+5g/M3Hl0
+5b1BDi8CAwhqByzhIGB/eazoZtNxdDkyOXHBkGHSfsQy+7F1WaOK4orKNb8WYfIf
+nvFhKpj8qbKk0Ydx1ghVvEubwC1yqWkxuBdHhHlBwNjpwYoJUnpf6l+ZyXF4zdtj
+cJn5lZwfdEJ6AXC1rI53LbI3GSIhhnsu5/itnwkCs8hDVNazZdpRboXGCif17UEn
+RdwgRNsfOqcKvGuaKHm75aneaIQyYidpNKuI/1J7Q/hmH1LVu7qeGbGwELnWr5uW
+85S3cDeMPZc9x1ACAlLYTwxQtnyH7xbes/ljWrsgOgALFWbV+ngvCksnQg84E4e0
+xJxAzlOpBlIL1fuNphNlDw8IvZSJufTJwFt7ID1tes9hhBH+E1JhUvi2UO4L2s/d
+fyr2p99JZLJnjFK15UKBzPbqt/+Lfrg28gJjCQymELM/s3BccsJjmByQQLEfdcPs
+ni98r9ct3ZF70JREPp/gsbZu5E35rq/enM0ow1PX5b82WNt8m1gOY0/faLzl/i8x
+V65y6RcyLXJOmgkROb+hrGJ7WRIL/45mrNkh+LaE6FmiUNwqWCY=
+=bZtA
 -----END PGP SIGNATURE-----

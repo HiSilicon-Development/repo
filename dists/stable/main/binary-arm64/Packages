@@ -145,39 +145,40 @@ SHA1: a708bb3ddd9efc4939d6995cc64622dcef76de8d
 SHA256: 101db04720d2499c679bef1afbfedfffe59fcefa056edaa8584454b4de2de2db
 
 Package: dvbip-oscam
-Version: 11900-20261214-2
+Version: 11900-20261214-3
 Architecture: arm64
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
-Installed-Size: 1422
+Installed-Size: 1424
 Depends: libpcsclite1, libusb-1.0-0
 Section: video
 Priority: optional
 Description: OSCam ARM64 with internal SCI, PCSC, libusb and systemd service
  Pre-built OSCam binary (/usr/local/bin/oscam), oscam.service, and
  non-overwriting default configuration files for DVB-IP Linux ARM64.
-Filename: pool/main/dvbip-oscam_11900-20261214-2_arm64.deb
-Size: 627252
-MD5sum: 3dc79718e7c72bfacc66a739ea674693
-SHA1: 7e42ef139b434f3e5afa42f9e94cbf9004cd29cf
-SHA256: a3e68d35c8df17e7fbbf69151d8baf74878c103d89a04c7e152e832cf9935fd4
+Filename: pool/main/dvbip-oscam_11900-20261214-3_arm64.deb
+Size: 629308
+MD5sum: 222caebf40b6867a2d8685c9d8f71570
+SHA1: 94a619c2c220fbf18b87e355b87f1c6fda329eb7
+SHA256: 9c81e15934adc39947410a0143b8f8baff1463fde43f1d49220cf2775fef14a8
 
 Package: dvbip-panel
-Version: 20261214-3
+Version: 20261214-4
 Architecture: arm64
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
-Installed-Size: 312
+Installed-Size: 504
 Depends: python3, python3-aiohttp, python3-pil, python3-evdev, fonts-wqy-zenhei, network-manager, wpasupplicant
 Section: admin
 Priority: optional
 Description: DVB-IP native HDMI TV console and Web management panel
  Unified HDMI DRM/KMS TV frontend and port 8080 Web console with
- Wi-Fi management, on-screen soft keyboard, static IP numeric keypad,
+ responsive mobile/desktop UI, Wi-Fi management, USB capture streaming,
+ lossless HLS slicing, HiSilicon hardware transcoding, Web terminal,
  virtual remote, EDID/HDMI control, DVB tuner monitoring, and Kodi fallback.
-Filename: pool/main/dvbip-panel_20261214-3_arm64.deb
-Size: 69080
-MD5sum: 74b15824e0c12df6c2b177b9fab42084
-SHA1: f2b73128ecf1b51f1d642eb3f26cc2224aca9e2f
-SHA256: 72001fa74909eb0ac311d0c421e5f8095b5e6aa6005c00e8abb12232c7a453d3
+Filename: pool/main/dvbip-panel_20261214-4_arm64.deb
+Size: 111340
+MD5sum: 1794e8b40ec986c88226898bb0e0b199
+SHA1: e24d6c49d65452bd420394788ced2cb1293df798
+SHA256: 331bac1d5939fe83a36c3baf5c3d8bbc49069b1d6175f82fd746e70e63aa2c7f
 
 Package: linux-headers-6.18.68-dvbip-1001
 Version: 6.18.68-1
