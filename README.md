@@ -1,8 +1,13 @@
-# DVB-IP Debian APT Repository
+# HiSilicon-Development 官方 APT 软件源
 
-为 `DVBIP-1001` / `1002` / `1004` / `1006`（Debian 12/13 ARM64）提供的官方 GPG 签名 APT 仓库，支持一键 `apt update && apt upgrade` 更新内核、模块、固件、面板与多媒体组件。
+面向 **DVBIP-1001 / 1002 / 1004 / 1006**、**HG680-KA / HG680-KB**、**CM311-5S-ZG**、**CM311-3**（Debian 12 / 13 ARM64）的签名软件源，当前维护 **Linux `6.18.y`** 分支（最新版本：`6.18.70`）。
 
-## 1. 添加 APT 源（老用户首次配置，复制执行即可）
+- **已安装系统**：直接通过本源 `sudo apt update && sudo apt upgrade` 无损升级内核、头文件与组件。
+- **首次刷机**：请前往 [HiSilicon-Development/firmware](https://github.com/HiSilicon-Development/firmware/releases/latest) 下载完整线刷包。
+
+> **机型限制**：所有 `dvbip-*` 软件包**仅限歌华 `DVBIP-1001 / 1002 / 1004 / 1006` 安装**；`HG680-KA/KB`、`CM311-5S-ZG`、`CM311-3` 请只安装各自的内核与头文件包。
+
+## 1. 添加软件源
 
 ```bash
 curl -fsSL https://hisilicon-development.github.io/repo/dvbip-archive-keyring.gpg | sudo tee /usr/share/keyrings/dvbip-archive-keyring.gpg >/dev/null
@@ -16,49 +21,34 @@ EOF
 sudo apt update
 ```
 
-## 2. 内核与固件更新（Debian 12 / 13 通用）
+## 2. 按机型安装内核与头文件
 
-- **新刷镜像**：出厂已预置 APT 源与对应机型内核包，直接执行 `sudo apt update && sudo apt upgrade` 即可自动升级。
-- **老镜像首次接入**：以前通过旧镜像或 `update.sh` 升级的机器，首次接入需按本机机型执行一次安装登记（以 `1006` 为例，之后就只需 `apt upgrade`）：
+| 机型 | 内核包 | 头文件包 |
+| --- | --- | --- |
+| DVBIP-1001 | `dvbip-kernel-1001` | `linux-headers-6.18.70-dvbip-1001` |
+| DVBIP-1002 | `dvbip-kernel-1002` | `linux-headers-6.18.70-dvbip-1002` |
+| DVBIP-1004（MxL214） | `dvbip-kernel-1004-mxl214` | `linux-headers-6.18.70-dvbip-1004` |
+| DVBIP-1004（R858） | `dvbip-kernel-1004-r858` | `linux-headers-6.18.70-dvbip-1004` |
+| DVBIP-1006 | `dvbip-kernel-1006` | `linux-headers-6.18.70-dvbip-1006` |
+| HG680-KA | `histb-kernel-hg680ka`（自动带上 Wi-Fi/蓝牙固件包） | `linux-headers-6.18.70-hg680ka-mv310` |
+| HG680-KB | `histb-kernel-hg680kb` | `linux-headers-6.18.70-hg680kb-mv310` |
+| CM311-5S-ZG | `linux-kernel-cm311-5s` | `linux-headers-6.18.70-cm311-5s` |
+| CM311-3（MSO9385） | `linux-kernel-cm311-3` | `linux-headers-6.18.70-cm311-3` |
 
-```bash
-# 示例（可选机型：1001 / 1002 / 1004-mxl214 / 1004-r858 / 1006）：
-sudo apt install dvbip-kernel-1006
-```
-
-### 安全与回滚机制
-- **防误删保护**：内核包启用了 `Protected: yes`，普通 `apt remove` 会被自动拒绝；即使强制卸载也绝不擦除 eMMC 内核分区。
-- **防刷错机型**：安装前自动校验当前板型与分区容量，跨机型包会被直接拦截。
-- **自动备份与一键回滚**：每次更新刷写 eMMC 前会自动备份旧内核至 `/var/backups/dvbip-kernel/prev/`；如需回到上一版内核，直接执行：
-  ```bash
-  sudo dvbip-rollback
-  sudo reboot
-  ```
-
-## 3. 可选组件（均支持 `apt upgrade` 自动升级）
+## 3. DVBIP* 专属组件
 
 | 包名 | 说明 |
-|---|---|
-| `dvbip-firmware` | DVB 解调器 / Wi-Fi 固件 + `dvbip-rollback` 回滚工具（内核包自动依赖） |
-| `dvbip-panel` | DVB-IP HDMI 电视前端 + Web 管理面板（端口 8080，含 Wi-Fi 软键盘管理） |
-| `dvbip-hivxe-ffmpeg` | HiVXE 硬件加速 FFmpeg 9.1 |
-| `dvbip-oscam` | OSCam（SCI + PCSC + libusb） |
-| `dvbip-kodi22` | Kodi 22 GBM（仅 Debian 13；内置 `pvr.iptvsimple`、`pvr.hts`、`inputstream.adaptive`、`inputstream.ffmpegdirect` 与 `repository.dvbip`） |
-| `linux-headers-6.18.68-dvbip-<机型>` | 内核头文件（编译第三方驱动按需安装） |
+| --- | --- |
+| `dvbip-firmware` | DVB-IP 硬件固件与一键回滚工具 `dvbip-rollback` |
+| `dvbip-panel` | HDMI 电视前端与网页管理面板（兼容 Debian 12 / 13） |
+| `dvbip-hivxe-ffmpeg` | 海思硬件加速 FFmpeg 9.1（兼容 Debian 12 / 13） |
+| `dvbip-oscam` | OSCam（支持内置读卡器、PCSC 与 USB 读卡器，兼容 Debian 12 / 13） |
+| `dvbip-kodi22` | Kodi 22 GBM（内置 IPTV Simple、Tvheadend 客户端、InputStream Adaptive、FFmpeg Direct 与插件源） |
 
-## 4. Kodi 22 在线二进制插件源（IPTV Simple / InputStream 等）
+## 4. Kodi 22 插件源
 
-由于 Kodi 官方插件源不在 Linux 平台分发编译好的 `.so` 二进制插件，本仓库同时托管了与 `dvbip-kodi22` ABI 完全匹配的 ARM64 二进制插件在线源（位于 `kodi-addons/piers/`）：
+下载 [`repository.dvbip-1.0.0.zip`](https://hisilicon-development.github.io/repo/kodi-addons/repository.dvbip-1.0.0.zip) 在 Kodi 中从 ZIP 安装，即可在线更新 `pvr.iptvsimple`、`pvr.hts`、`inputstream.adaptive`、`inputstream.ffmpegdirect`。
 
-| 插件 ID | 说明 | 当前版本 |
-|---|---|---|
-| `pvr.iptvsimple` | IPTV Simple Client（M3U 直播源 / EPG / 回看） | `22.7.1` |
-| `pvr.hts` | TvHeadend HTSP Client | `22.9.8` |
-| `inputstream.adaptive` | HLS / DASH 自适应流输入插件 | `22.3.24` |
-| `inputstream.ffmpegdirect` | FFmpeg Direct 输入插件（IPTV 回看 / 特殊流） | `22.2.12` |
-
-### 已刷机用户在 Kodi 界面内安装方法
-1. 在 Kodi 中打开未知来源：**设置 → 系统 → 插件 → 打开「未知来源」**。
-2. 下载 [`kodi-addons/repository.dvbip-1.0.0.zip`](https://hisilicon-development.github.io/repo/kodi-addons/repository.dvbip-1.0.0.zip)（放到 U 盘或 SMB 共享目录）。
-3. 在 Kodi 中选择 **插件 → 从 ZIP 文件安装**，选中 `repository.dvbip-1.0.0.zip`。
-4. 随后进入 **从库安装 → DVB-IP Linux ARM64 Add-on Repository**，即可在线安装与自动更新上述二进制插件（新安装的 `dvbip-kodi22` 已默认内置该源与全部 4 个插件）。
+## 5. 安全与回滚
+- 内核包受系统保护，防止 `apt remove` 误删；卸载不会擦除 eMMC 内核分区。
+- 更新前自动备份旧内核到 `/var/backups/dvbip-kernel/prev/`，异常时可执行 `sudo dvbip-rollback && sudo reboot` 一键回滚。

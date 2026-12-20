@@ -1,7 +1,8 @@
-<!doctype html><meta charset="utf-8"><title>DVB-IP APT Repository</title>
-<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:48px auto;padding:0 16px;line-height:1.6}pre{background:#111827;color:#e5e7eb;padding:14px;border-radius:8px;overflow:auto}</style>
-<h1>DVB-IP Debian APT Repository</h1>
-<p>GPG-signed Debian ARM64 APT repository for DVBIP-1001/1002/1004/1006.</p>
+<!doctype html><meta charset="utf-8"><title>HiSilicon-Development 官方 APT 软件源</title>
+<style>body{font-family:system-ui,sans-serif;max-width:780px;margin:48px auto;padding:0 16px;line-height:1.6}pre{background:#111827;color:#e5e7eb;padding:14px;border-radius:8px;overflow:auto}</style>
+<h1>HiSilicon-Development 官方 APT 软件源</h1>
+<p>面向 <strong>DVBIP-1001 / 1002 / 1004 / 1006</strong>、<strong>HG680-KA / HG680-KB</strong>、<strong>CM311-5S-ZG</strong>、<strong>CM311-3</strong>（Debian 12 / 13 ARM64）的签名在线软件源（Linux <code>6.18.y</code>）。</p>
+<p><strong>机型限制：</strong>所有 <code>dvbip-*</code> 软件包仅限歌华 DVBIP-1001 / 1002 / 1004 / 1006 安装。</p>
 <pre>curl -fsSL https://hisilicon-development.github.io/repo/dvbip-archive-keyring.gpg | sudo tee /usr/share/keyrings/dvbip-archive-keyring.gpg >/dev/null
 cat &lt;&lt;'EOF' | sudo tee /etc/apt/sources.list.d/dvbip.sources >/dev/null
 Types: deb
@@ -11,4 +12,4 @@ Components: main
 Signed-By: /usr/share/keyrings/dvbip-archive-keyring.gpg
 EOF
 sudo apt update</pre>
-<p>See <a href="https://github.com/HiSilicon-Development/repo">GitHub README</a> for full package list and rollback instructions.</p>
+<p>完整软件包清单与回滚说明见 <a href="https://github.com/HiSilicon-Development/repo">GitHub README</a>；首次完整线刷包与版本说明请前往 <a href="https://github.com/HiSilicon-Development/firmware/releases/latest">firmware Releases</a>。</p>

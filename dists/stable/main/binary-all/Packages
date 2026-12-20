@@ -1,18 +1,34 @@
 Package: dvbip-firmware
-Version: 20261214-3
+Version: 20261221-1
 Architecture: all
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
-Installed-Size: 292
+Installed-Size: 245
+Depends: kmod
 Section: kernel
 Priority: optional
 Description: DVB-IP hardware firmware bundle and kernel rollback utility
- Provides DVB tuner/demodulator, Wi-Fi, and regulatory firmware synced
- safely into /lib/firmware (conflict-free with Debian firmware-realtek
- and wireless-regdb on Debian 12/13), along with dvbip-rollback and
- Debian generic kernel APT pin protection.
-Filename: pool/main/dvbip-firmware_20261214-3_all.deb
-Size: 196652
-MD5sum: 5c3bf8145a6bc58ceb11f121e1330167
-SHA1: 2684eb77c0df77efe92329b796c8a08c0a57b8dd
-SHA256: 06b183049340b64262f30a622ff9e3829c091e4738c47799063ad3712f500fe4
+ Provides DVB-IP tuner/demodulator, Wi-Fi, and regulatory
+ firmware synced safely into /lib/firmware (conflict-free with Debian
+ firmware-realtek and wireless-regdb), along with dvbip-rollback and
+ generic kernel APT pin protection. Restricted to DVBIP-1001/1002/1004/1006.
+Filename: pool/main/dvbip-firmware_20261221-1_all.deb
+Size: 147372
+MD5sum: cf9e57748e80ddeb34f99b1c2d7bba12
+SHA1: fb223c8d739b2ec3689a23d8852839dfda1fecba
+SHA256: 764146619d5c299d3c887526a10433bd757980a4991da315691426597b578c61
+
+Package: histb-firmware-hg680ka
+Version: 20261221-1
+Architecture: all
+Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
+Installed-Size: 999
+Section: kernel
+Priority: optional
+Description: MT7668 Wi-Fi and Bluetooth firmware for FiberHome HG680-KA
+ Installs MT7668 SDIO Wi-Fi/BT runtime firmware into /lib/firmware.
+Filename: pool/main/histb-firmware-hg680ka_20261221-1_all.deb
+Size: 595880
+MD5sum: aa60a48f9451f583974626e8082848a4
+SHA1: 368e810440b6116f17d813a03f2bc469da24fdb9
+SHA256: 30dec03c2ec910ad4db6f29df9ee254dbe51f0a3134f911a653f2b544492e913
 
