@@ -1,8 +1,8 @@
 Package: dvbip-hivxe-ffmpeg
-Version: 9.1-20261221-1
+Version: 9.1-20261224-1
 Architecture: arm64
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
-Installed-Size: 9893
+Installed-Size: 9894
 Pre-Depends: libc6 (>= 2.36)
 Section: video
 Priority: optional
@@ -10,114 +10,114 @@ Description: HiVXE hardware-accelerated FFmpeg 9.1 for DVB-IP ARM64
  Standalone FFmpeg 9.1 binary (/usr/local/bin/hivxe-ffmpeg) and companion
  libraries (/usr/local/lib/hivxe-ffmpeg) with HiSilicon V4L2-Request and
  HiVXE hardware encode/decode support. Restricted to DVBIP-1001/1002/1004/1006.
-Filename: pool/main/dvbip-hivxe-ffmpeg_9.1-20261221-1_arm64.deb
-Size: 3218480
-MD5sum: 714fe1b717943f8cab6afa901cbe87bb
-SHA1: 9c349e26b8b3b6fcd5323f685559a2572050dbc7
-SHA256: a5f19690fc2af7fac2836312ed68f571e0186eea1cae71f2af8e83851045a18e
+Filename: pool/main/dvbip-hivxe-ffmpeg_9.1-20261224-1_arm64.deb
+Size: 3258340
+MD5sum: c60077f93ac84c6023f55c1725ba83f9
+SHA1: af0c17fbd760f6e45a10834832c672a8ef7459ed
+SHA256: db1162e2dc6c27df5c275c54d120ef1098eb5ec2b81954cc1559f963dc0aaf82
 
 Package: dvbip-kernel-1001
-Version: 6.18.70-20261221-1
+Version: 6.18.71-20261224-1
 Architecture: arm64
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
-Installed-Size: 18234
+Installed-Size: 18317
 Protected: yes
-Depends: dvbip-firmware (>= 20261221-1), kmod
+Depends: dvbip-firmware (>= 20261224-1), kmod
 Conflicts: dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Replaces: dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Section: kernel
 Priority: optional
-Description: Linux 6.18.70 kernel image and modules for DVBIP-1001
- Safely installs /lib/modules/6.18.70-dvbip-1001 and flashes trustedcore.img to /dev/mmcblk0p4
+Description: Linux 6.18.71 kernel image and modules for DVBIP-1001
+ Safely installs /lib/modules/6.18.71-dvbip-1001 and flashes trustedcore.img to /dev/mmcblk0p4
  with strict DVBIP board verification, backup and SHA-256 readback check.
-Filename: pool/main/dvbip-kernel-1001_6.18.70-20261221-1_arm64.deb
-Size: 13409396
-MD5sum: 8a30510d14a5e598fa841451e79dedde
-SHA1: db31bf61f6c504fd8db46a8082ec9890092fa506
-SHA256: 8ea7e4ba8a584e3006c90575a3a26f66e6a1a4c14bda7e3b035c0550be22804b
+Filename: pool/main/dvbip-kernel-1001_6.18.71-20261224-1_arm64.deb
+Size: 13500764
+MD5sum: 8a14f26df454932dc0471555b62a1f04
+SHA1: caed9eeadc300ade6c1a0da27b187631955ac96c
+SHA256: 56258178870e3bff6e35b0fd3e4e65908e1b27b51a4554d7fd2f5cb080bb971e
 
 Package: dvbip-kernel-1002
-Version: 6.18.70-20261221-1
+Version: 6.18.71-20261224-1
 Architecture: arm64
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
-Installed-Size: 24378
+Installed-Size: 24461
 Protected: yes
-Depends: dvbip-firmware (>= 20261221-1), kmod
+Depends: dvbip-firmware (>= 20261224-1), kmod
 Conflicts: dvbip-kernel-1001, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Replaces: dvbip-kernel-1001, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Section: kernel
 Priority: optional
-Description: Linux 6.18.70 kernel image and modules for DVBIP-1002
- Safely installs /lib/modules/6.18.70-dvbip-1002 and flashes kernel.img to /dev/mmcblk0p4
+Description: Linux 6.18.71 kernel image and modules for DVBIP-1002
+ Safely installs /lib/modules/6.18.71-dvbip-1002 and flashes kernel.img to /dev/mmcblk0p4
  with strict DVBIP board verification, backup and SHA-256 readback check.
-Filename: pool/main/dvbip-kernel-1002_6.18.70-20261221-1_arm64.deb
-Size: 13411880
-MD5sum: 45d5335d950ea7d178615df57ca98cf2
-SHA1: 0e8e66680d5d2ad64356b9aed6b0dcf85ddb6041
-SHA256: a9aca357e93c73e846e7eaeca2c4f971337cf4137e0d559de63079f563ddd17e
+Filename: pool/main/dvbip-kernel-1002_6.18.71-20261224-1_arm64.deb
+Size: 13503348
+MD5sum: a7bd241d261b919993eed6a106008f80
+SHA1: 595918fec98b4a592aa3e718447bb407e1d4f342
+SHA256: 0a5406d321e053bff73f48844bce08660e79ff6b0e5731f17d3dbe251bcd188b
 
 Package: dvbip-kernel-1004-mxl214
-Version: 6.18.70-20261221-1
+Version: 6.18.71-20261224-1
 Architecture: arm64
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
-Installed-Size: 19283
+Installed-Size: 19365
 Protected: yes
-Depends: dvbip-firmware (>= 20261221-1), kmod
+Depends: dvbip-firmware (>= 20261224-1), kmod
 Conflicts: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Replaces: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-r858, dvbip-kernel-1006
 Section: kernel
 Priority: optional
-Description: Linux 6.18.70 kernel image and modules for DVBIP-1004-mxl214
- Safely installs /lib/modules/6.18.70-dvbip-1004 and flashes recovery-mxl214.img to /dev/mmcblk0p3
+Description: Linux 6.18.71 kernel image and modules for DVBIP-1004-mxl214
+ Safely installs /lib/modules/6.18.71-dvbip-1004 and flashes recovery-mxl214.img to /dev/mmcblk0p3
  with strict DVBIP board verification, backup and SHA-256 readback check.
-Filename: pool/main/dvbip-kernel-1004-mxl214_6.18.70-20261221-1_arm64.deb
-Size: 13436724
-MD5sum: cf4178f20c6e432653c1aaf007fb2386
-SHA1: a527638161c5c740115fdc1e627ae4e39813024f
-SHA256: d65dc298afd23efbdae131904942a09b46e769fe37a9c3fe7fd3ab0cf3cddd44
+Filename: pool/main/dvbip-kernel-1004-mxl214_6.18.71-20261224-1_arm64.deb
+Size: 13526496
+MD5sum: dc36d78470c7257822b15e4ea5595422
+SHA1: a9e6be067f2103a1edc7d6b25fbc35574b54e8c5
+SHA256: 6ccf99460914acad8b96b1a87686d4f9c8b11743d013e26e7be0ec03ff911799
 
 Package: dvbip-kernel-1004-r858
-Version: 6.18.70-20261221-1
+Version: 6.18.71-20261224-1
 Architecture: arm64
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
-Installed-Size: 19283
+Installed-Size: 19365
 Protected: yes
-Depends: dvbip-firmware (>= 20261221-1), kmod
+Depends: dvbip-firmware (>= 20261224-1), kmod
 Conflicts: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1006
 Replaces: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1006
 Section: kernel
 Priority: optional
-Description: Linux 6.18.70 kernel image and modules for DVBIP-1004-r858
- Safely installs /lib/modules/6.18.70-dvbip-1004 and flashes recovery-r858.img to /dev/mmcblk0p3
+Description: Linux 6.18.71 kernel image and modules for DVBIP-1004-r858
+ Safely installs /lib/modules/6.18.71-dvbip-1004 and flashes recovery-r858.img to /dev/mmcblk0p3
  with strict DVBIP board verification, backup and SHA-256 readback check.
-Filename: pool/main/dvbip-kernel-1004-r858_6.18.70-20261221-1_arm64.deb
-Size: 13437000
-MD5sum: 47b543d636eece213d296cebb595632f
-SHA1: d59370af73e754fbeaf2d25863b8f6774b05d0fd
-SHA256: 9bf726bb64b49f5f3b7a0b90ec533f7da4c6a842a62f68b59f09c08f4dbe9206
+Filename: pool/main/dvbip-kernel-1004-r858_6.18.71-20261224-1_arm64.deb
+Size: 13526504
+MD5sum: 324c52f57fa769dc9dccfdf6a9014c76
+SHA1: dee5efba122023be57016e3714c75075ce7fe186
+SHA256: 403dcdf2532a3cca4d71638609803732b82a2e1c37b7915744ac1644e2de7445
 
 Package: dvbip-kernel-1006
-Version: 6.18.70-20261221-1
+Version: 6.18.71-20261224-1
 Architecture: arm64
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
-Installed-Size: 18235
+Installed-Size: 18317
 Protected: yes
-Depends: dvbip-firmware (>= 20261221-1), kmod
+Depends: dvbip-firmware (>= 20261224-1), kmod
 Conflicts: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858
 Replaces: dvbip-kernel-1001, dvbip-kernel-1002, dvbip-kernel-1004-mxl214, dvbip-kernel-1004-r858
 Section: kernel
 Priority: optional
-Description: Linux 6.18.70 kernel image and modules for DVBIP-1006
- Safely installs /lib/modules/6.18.70-dvbip-1006 and flashes trustedcore.img to /dev/mmcblk0p4
+Description: Linux 6.18.71 kernel image and modules for DVBIP-1006
+ Safely installs /lib/modules/6.18.71-dvbip-1006 and flashes trustedcore.img to /dev/mmcblk0p4
  with strict DVBIP board verification, backup and SHA-256 readback check.
-Filename: pool/main/dvbip-kernel-1006_6.18.70-20261221-1_arm64.deb
-Size: 13409416
-MD5sum: f0513a3077c3c36cf3eb9a1a66b8d0f7
-SHA1: e1d73f6f4fcd7b45db8c49e24567b1760fe995a0
-SHA256: 2a0b1a247cf0d560be17d49daa602e510e711078be9fe92508ef96399c21aeb2
+Filename: pool/main/dvbip-kernel-1006_6.18.71-20261224-1_arm64.deb
+Size: 13501656
+MD5sum: 3423be2ad52f12c106d9f1c5bce60550
+SHA1: ab27e2fd9730e1cc0a83c84737de43dde3f97c2b
+SHA256: 17ebeb65cae93b639db0caddc407b65467ae3dc082557bfea9a0aef864e02a66
 
 Package: dvbip-kodi22
-Version: 22.0-20261221-1
+Version: 22.0-20261224-1
 Architecture: arm64
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
 Installed-Size: 112303
@@ -130,14 +130,14 @@ Description: Kodi 22 (Piers) GBM ARM64 with V4L2-Request, PVR, InputStream and s
  ALSA HDMI passthrough config, pvr.iptvsimple, pvr.hts,
  inputstream.adaptive, inputstream.ffmpegdirect, and repository.dvbip.
  Restricted to DVBIP-1001/1002/1004/1006.
-Filename: pool/main/dvbip-kodi22_22.0-20261221-1_arm64.deb
-Size: 39749560
-MD5sum: 64145e261c4d35202dc1c0b121c57475
-SHA1: 7bc7ece87cf9c61a5982fd922eeee866cbe55ef7
-SHA256: e4f4380bd6f14f897c85dbf16ce53e74d6112920b6c0229e4d109c2eb56a9909
+Filename: pool/main/dvbip-kodi22_22.0-20261224-1_arm64.deb
+Size: 39753156
+MD5sum: 9eb5fc549f47707ed033c46cce7d2872
+SHA1: 01a84eb5d6d3b36ffb9b41d2b0c544005acd8c6b
+SHA256: 2d3bc1eed5b6709bf2e8aa2e64af3332673dc140f30cc5628ee7ce1032c74c59
 
 Package: dvbip-oscam
-Version: 11900-20261221-1
+Version: 11900-20261224-1
 Architecture: arm64
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
 Installed-Size: 1426
@@ -147,253 +147,254 @@ Priority: optional
 Description: OSCam ARM64 with internal SCI, PCSC, libusb and systemd service
  Pre-built OSCam binary (/usr/local/bin/oscam), oscam.service,
  and non-overwriting default configs. Restricted to DVBIP-1001/1002/1004/1006.
-Filename: pool/main/dvbip-oscam_11900-20261221-1_arm64.deb
-Size: 630416
-MD5sum: e3f3f01d1b68a6a90550d989278f7a43
-SHA1: dcf9cd196e701585b4daf8ac9531944b900fc03c
-SHA256: 50c5d5b1418d455318d091a0f228e22413d65bb587075ac8d9371c5be8930435
+Filename: pool/main/dvbip-oscam_11900-20261224-1_arm64.deb
+Size: 629948
+MD5sum: d3723792ff31b7ca64e3989a141ee573
+SHA1: e8e354e2b9820f7f8591019fb54fa47080ec6b76
+SHA256: f36d950b4a88a9e3638b16ee533d4783a086c803c7778df042e9b50238b44682
 
 Package: dvbip-panel
-Version: 20261221-1
+Version: 20261224-1
 Architecture: arm64
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
-Installed-Size: 14697
+Installed-Size: 20431
 Depends: python3 (>= 3.11), python3 (<< 3.14), python3-aiohttp, python3-pil, python3-evdev, fonts-wqy-zenhei, network-manager, wpasupplicant, libdrm2, edid-decode, ethtool, fbset, curl, iproute2
+Recommends: rtl-sdr, librtlsdr0
 Section: admin
 Priority: optional
-Description: DVB-IP native HDMI TV console and Web management panel (compiled binary)
- Dual-ABI ARM64 Cython binary edition (Debian 12 Python 3.11 + Debian 13 Python 3.13)
- of the unified HDMI DRM/KMS TV frontend and dual-stack IPv4/IPv6 Web console with modular frontend assets, port
- fallback, auto-detected Tvheadend/OSCam/panel/DDNS-Go ports, hardened auth
- + TOTP, Wi-Fi management, USB capture, HLS slicing, hardware transcoding,
- Web terminal, and sanitized diagnostics export. Restricted to DVBIP-1001/1002/1004/1006.
-Filename: pool/main/dvbip-panel_20261221-1_arm64.deb
-Size: 3364280
-MD5sum: 0a628b325b2fbd6c84c3db4274680e9c
-SHA1: ecd20abf315bc572bc240fb590ad364d666ffd4a
-SHA256: 875dfe7259b341ffde22fce66e9d1525acc2bd45f4bce07af0c3121d5ad3a93f
+Description: DVB-IP native HDMI TV console and Web management panel
+ Unified HDMI DRM/KMS TV frontend and dual-stack IPv4/IPv6 Web console
+ with automatic port fallback, hardened auth + TOTP, Wi-Fi management,
+ USB capture, HLS slicing, hardware transcoding, native RTL-SDR FM/NFM/AM
+ radio and spectrum scanner, Web terminal, and diagnostics export.
+ Restricted to DVBIP-1001/1002/1004/1006.
+Filename: pool/main/dvbip-panel_20261224-1_arm64.deb
+Size: 4874720
+MD5sum: 12031761275e7397fbd57a95b00db336
+SHA1: 03a19dcf2a1797e317a6d4bac5234b004169bb2a
+SHA256: cb0b659bd2ab1afffbbb3d1af5faa228338f6166fa13ed1b5bbd72a36bf7b2b1
 
 Package: histb-kernel-hg680ka
-Version: 6.18.70-20261221-1
+Version: 6.18.71-20261224-1
 Architecture: arm64
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
-Installed-Size: 24350
+Installed-Size: 24556
 Protected: yes
 Depends: kmod, histb-firmware-hg680ka
 Section: kernel
 Priority: optional
-Description: Linux 6.18.70 kernel image and modules for HG680KA
- Safely installs /lib/modules/6.18.70-hg680ka-mv310 and flashes kernel.img to /dev/mmcblk0p4
+Description: Linux 6.18.71 kernel image and modules for HG680KA
+ Safely installs /lib/modules/6.18.71-hg680ka-mv310 and flashes kernel.img to /dev/mmcblk0p4
  with board verification, backup and SHA-256 readback check.
-Filename: pool/main/histb-kernel-hg680ka_6.18.70-20261221-1_arm64.deb
-Size: 14323760
-MD5sum: 33dbc5bbf138c53efa2e71bc2c1aa258
-SHA1: 41a427841860d47feb49f6c27d5e08da3c75432c
-SHA256: b38e91579154dbdad4853096a34209353bd8c060cd4df997c254fe46c533b67a
+Filename: pool/main/histb-kernel-hg680ka_6.18.71-20261224-1_arm64.deb
+Size: 14562036
+MD5sum: e5650a517b1cc751182f1a839d989085
+SHA1: 45039e1dbb8389ae5b8263c572d17984ac953d3e
+SHA256: a85264d984f56f08510e4f979b9f07673e638fcc47e9bd0e1021c98bcf9d9d7b
 
 Package: histb-kernel-hg680kb
-Version: 6.18.70-20261221-1
+Version: 6.18.71-20261224-1
 Architecture: arm64
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
-Installed-Size: 23970
+Installed-Size: 24177
 Protected: yes
 Depends: kmod
 Section: kernel
 Priority: optional
-Description: Linux 6.18.70 kernel image and modules for HG680KB
- Safely installs /lib/modules/6.18.70-hg680kb-mv310 and flashes kernel.img to /dev/mmcblk0p4
+Description: Linux 6.18.71 kernel image and modules for HG680KB
+ Safely installs /lib/modules/6.18.71-hg680kb-mv310 and flashes kernel.img to /dev/mmcblk0p4
  with board verification, backup and SHA-256 readback check.
-Filename: pool/main/histb-kernel-hg680kb_6.18.70-20261221-1_arm64.deb
-Size: 13938516
-MD5sum: 7740832ae57b3143b1a91cc1b2b27d21
-SHA1: d75f79d9e379fec11d5fe84f63255e234940b37d
-SHA256: 654525a2f61832d34602b89f27dc7809a1af42bd28f240b478cfe33ea86e4c3c
+Filename: pool/main/histb-kernel-hg680kb_6.18.71-20261224-1_arm64.deb
+Size: 14178468
+MD5sum: 6b1a1b7d7c33ffd7cb555aea8a2e707e
+SHA1: 2bda39a0a9b5e7862b7d9e9dc74f16b7e2865152
+SHA256: 2df611b3310a45e18e70176bbdabca302288fe8b98cba1edf7290e448b27065f
 
-Package: linux-headers-6.18.70-cm311-3
-Version: 6.18.70-1
+Package: linux-headers-6.18.71-cm311-3
+Version: 6.18.71-1
 Section: kernel
 Priority: optional
 Architecture: arm64
-Installed-Size: 49597
+Installed-Size: 49611
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
 Depends: libc6 (>= 2.36)
 Suggests: make, bc, gcc, clang, lld, llvm
-Description: Linux kernel headers for 6.18.70-cm311-3
+Description: Linux kernel headers for 6.18.71-cm311-3
  This package provides kernel header files and AArch64 Kbuild host
- tools for building out-of-tree modules against Linux 6.18.70-cm311-3
+ tools for building out-of-tree modules against Linux 6.18.71-cm311-3
  (built with LLVM=1 CC=clang LD=ld.lld).
-Filename: pool/main/linux-headers-6.18.70-cm311-3_6.18.70-1_arm64.deb
-Size: 8823020
-MD5sum: 46d28243a956d43dfe1ada1e649b4b7b
-SHA1: 562ee214c02a92a880166a22460638294c0bae55
-SHA256: e855f53f5b06b1c5fdf58838520ca8bd10fc50f92c01ae28b011a827a928e481
+Filename: pool/main/linux-headers-6.18.71-cm311-3_6.18.71-1_arm64.deb
+Size: 8825324
+MD5sum: 33a100dd893b3e4df161331421c213db
+SHA1: c06b6571468ba49e4997159c70f0a9285dcd0f87
+SHA256: 19c9d2fda9f18f890b676e94ff3d81405f13132262c245e2219d657ad752a248
 
-Package: linux-headers-6.18.70-cm311-5s
-Version: 6.18.70-1
+Package: linux-headers-6.18.71-cm311-5s
+Version: 6.18.71-1
 Section: kernel
 Priority: optional
 Architecture: arm64
-Installed-Size: 49554
+Installed-Size: 49586
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
 Depends: libc6 (>= 2.36)
 Suggests: make, bc, gcc, clang, lld, llvm
-Description: Linux kernel headers for 6.18.70-cm311-5s
+Description: Linux kernel headers for 6.18.71-cm311-5s
  This package provides kernel header files and AArch64 Kbuild host
- tools for building out-of-tree modules against Linux 6.18.70-cm311-5s
+ tools for building out-of-tree modules against Linux 6.18.71-cm311-5s
  (built with LLVM=1 CC=clang LD=ld.lld).
-Filename: pool/main/linux-headers-6.18.70-cm311-5s_6.18.70-1_arm64.deb
-Size: 8813004
-MD5sum: 3d0e5ddc36c78835aa519372c39a6cc5
-SHA1: e41848565c62814be3896e929989637762882c01
-SHA256: 8ae32d9d9f9791e9fef1d20df0f8cfce3a6b52c283d6a8c76f57609da8e96cd4
+Filename: pool/main/linux-headers-6.18.71-cm311-5s_6.18.71-1_arm64.deb
+Size: 8818124
+MD5sum: 63e7263268c096c412bdeb1a03c70df5
+SHA1: ea04b7d86ff87e1f9df2d65583cd8caa6ea54bf9
+SHA256: 1ea0bf3b60bfa2b0f75109242c158d6c43e3976a1625c112e9274c6e7c8f70c0
 
-Package: linux-headers-6.18.70-dvbip-1001
-Version: 6.18.70-1
+Package: linux-headers-6.18.71-dvbip-1001
+Version: 6.18.71-1
 Section: kernel
 Priority: optional
 Architecture: arm64
-Installed-Size: 49709
+Installed-Size: 49717
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
 Depends: libc6 (>= 2.36)
 Suggests: make, bc, gcc, clang, lld, llvm
-Description: Linux kernel headers for 6.18.70-dvbip-1001
+Description: Linux kernel headers for 6.18.71-dvbip-1001
  This package provides kernel header files and AArch64 Kbuild host
- tools for building out-of-tree modules against Linux 6.18.70-dvbip-1001
+ tools for building out-of-tree modules against Linux 6.18.71-dvbip-1001
  (built with LLVM=1 CC=clang LD=ld.lld).
-Filename: pool/main/linux-headers-6.18.70-dvbip-1001_6.18.70-1_arm64.deb
-Size: 8836536
-MD5sum: 99b09527211dd87069acb4ea31de83dd
-SHA1: 7f7188604187d6fd197510de2c7e79eef3171ff2
-SHA256: 2a86358fdcf3dda1949a110645310b7caa251dac0b2393992a1d9993d56df8ec
+Filename: pool/main/linux-headers-6.18.71-dvbip-1001_6.18.71-1_arm64.deb
+Size: 8838496
+MD5sum: c68d9f54998104ba27725634115e8dff
+SHA1: 125663dc0d97ce72329f889f62c2f1818d9d1b05
+SHA256: e8d47f312452cc7ce5602a179626dd09e709d332d6bc0e27c9a448be7f6dd448
 
-Package: linux-headers-6.18.70-dvbip-1002
-Version: 6.18.70-1
+Package: linux-headers-6.18.71-dvbip-1002
+Version: 6.18.71-1
 Section: kernel
 Priority: optional
 Architecture: arm64
-Installed-Size: 49709
+Installed-Size: 49717
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
 Depends: libc6 (>= 2.36)
 Suggests: make, bc, gcc, clang, lld, llvm
-Description: Linux kernel headers for 6.18.70-dvbip-1002
+Description: Linux kernel headers for 6.18.71-dvbip-1002
  This package provides kernel header files and AArch64 Kbuild host
- tools for building out-of-tree modules against Linux 6.18.70-dvbip-1002
+ tools for building out-of-tree modules against Linux 6.18.71-dvbip-1002
  (built with LLVM=1 CC=clang LD=ld.lld).
-Filename: pool/main/linux-headers-6.18.70-dvbip-1002_6.18.70-1_arm64.deb
-Size: 8836468
-MD5sum: 6822b2254fb7d9ffbaf68e12c8a6c40a
-SHA1: 192bb93dbde98983d8605fae12d170fd2fe2a091
-SHA256: b8a3583a62080b8e38fa4616fe8f570c089c1d91b6795e248cf92fbd5bf71b41
+Filename: pool/main/linux-headers-6.18.71-dvbip-1002_6.18.71-1_arm64.deb
+Size: 8838480
+MD5sum: 6cbb44ad0eb8a55fba20f96bbe3241c0
+SHA1: 6875a1aef75bbb346275263af15a6676fede5647
+SHA256: de4c5941729a9ebd27b7a8f83d6e616c2634a762a9ec2bf6c5a8de588058512a
 
-Package: linux-headers-6.18.70-dvbip-1004
-Version: 6.18.70-1
+Package: linux-headers-6.18.71-dvbip-1004
+Version: 6.18.71-1
 Section: kernel
 Priority: optional
 Architecture: arm64
-Installed-Size: 49709
+Installed-Size: 49717
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
 Depends: libc6 (>= 2.36)
 Suggests: make, bc, gcc, clang, lld, llvm
-Description: Linux kernel headers for 6.18.70-dvbip-1004
+Description: Linux kernel headers for 6.18.71-dvbip-1004
  This package provides kernel header files and AArch64 Kbuild host
- tools for building out-of-tree modules against Linux 6.18.70-dvbip-1004
+ tools for building out-of-tree modules against Linux 6.18.71-dvbip-1004
  (built with LLVM=1 CC=clang LD=ld.lld).
-Filename: pool/main/linux-headers-6.18.70-dvbip-1004_6.18.70-1_arm64.deb
-Size: 8836800
-MD5sum: e56a1fa98164fbec0f88adff48d23aad
-SHA1: d734c16392e0bb7760a3706de861ca19dca274b6
-SHA256: cb699d2909374aa3275a4257514d119946991b11e05f9e255b3c37d39b93b9ce
+Filename: pool/main/linux-headers-6.18.71-dvbip-1004_6.18.71-1_arm64.deb
+Size: 8838288
+MD5sum: 87d9a41e64d34d2cd2d37140dd534052
+SHA1: d9c55ff9bf277f2947addce2f5ed4a7901670104
+SHA256: d68c52d2b60a9c51615d8a7d257fc57679bc33f4502ea457890e7be2a49521aa
 
-Package: linux-headers-6.18.70-dvbip-1006
-Version: 6.18.70-1
+Package: linux-headers-6.18.71-dvbip-1006
+Version: 6.18.71-1
 Section: kernel
 Priority: optional
 Architecture: arm64
-Installed-Size: 49709
+Installed-Size: 49717
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
 Depends: libc6 (>= 2.36)
 Suggests: make, bc, gcc, clang, lld, llvm
-Description: Linux kernel headers for 6.18.70-dvbip-1006
+Description: Linux kernel headers for 6.18.71-dvbip-1006
  This package provides kernel header files and AArch64 Kbuild host
- tools for building out-of-tree modules against Linux 6.18.70-dvbip-1006
+ tools for building out-of-tree modules against Linux 6.18.71-dvbip-1006
  (built with LLVM=1 CC=clang LD=ld.lld).
-Filename: pool/main/linux-headers-6.18.70-dvbip-1006_6.18.70-1_arm64.deb
-Size: 8836604
-MD5sum: 14e51ce9e0ba2905932abebcc65581f8
-SHA1: 8030d1fe57044a5195070bce33243f8f72fa856f
-SHA256: 6c0087e69cab8209e7fa7a5065ae28884b22ea30895e11ec361050e80e7e8636
+Filename: pool/main/linux-headers-6.18.71-dvbip-1006_6.18.71-1_arm64.deb
+Size: 8838284
+MD5sum: dd1702f2a85fc09f93ac45f2cda0ba0b
+SHA1: 45e16ab0310210d687dbf385bfc40e1af4774faa
+SHA256: d1929cf7d2eeffb7e2ea47585f71a54423d4ccd3eb7426d10d40c29fd9ea25da
 
-Package: linux-headers-6.18.70-hg680ka-mv310
-Version: 6.18.70-1
+Package: linux-headers-6.18.71-hg680ka-mv310
+Version: 6.18.71-1
 Section: kernel
 Priority: optional
 Architecture: arm64
-Installed-Size: 49748
+Installed-Size: 49767
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
 Depends: libc6 (>= 2.36)
 Suggests: make, bc, gcc, clang, lld, llvm
-Description: Linux kernel headers for 6.18.70-hg680ka-mv310
+Description: Linux kernel headers for 6.18.71-hg680ka-mv310
  This package provides kernel header files and AArch64 Kbuild host
- tools for building out-of-tree modules against Linux 6.18.70-hg680ka-mv310
+ tools for building out-of-tree modules against Linux 6.18.71-hg680ka-mv310
  (built with LLVM=1 CC=clang LD=ld.lld).
-Filename: pool/main/linux-headers-6.18.70-hg680ka-mv310_6.18.70-1_arm64.deb
-Size: 8842992
-MD5sum: 07923c6757e519b0d9908d2a0b41a439
-SHA1: 54a8ccb485f7563e8d73074eca4d582b83e5ed17
-SHA256: 7fb4e19848501a1942bd07bb3959afede90907dddc266b05072bfb153d45758f
+Filename: pool/main/linux-headers-6.18.71-hg680ka-mv310_6.18.71-1_arm64.deb
+Size: 8845944
+MD5sum: 5a1aaaf1d3d5abe638a50c20e5ff0b41
+SHA1: 144024752a26bd8fcda383218c9ce2dabe36172f
+SHA256: aade5259f6bdb3be858e6a5951d39bbc814e9e4dba09c9ab569bf4e0047f40ba
 
-Package: linux-headers-6.18.70-hg680kb-mv310
-Version: 6.18.70-1
+Package: linux-headers-6.18.71-hg680kb-mv310
+Version: 6.18.71-1
 Section: kernel
 Priority: optional
 Architecture: arm64
-Installed-Size: 49748
+Installed-Size: 49767
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
 Depends: libc6 (>= 2.36)
 Suggests: make, bc, gcc, clang, lld, llvm
-Description: Linux kernel headers for 6.18.70-hg680kb-mv310
+Description: Linux kernel headers for 6.18.71-hg680kb-mv310
  This package provides kernel header files and AArch64 Kbuild host
- tools for building out-of-tree modules against Linux 6.18.70-hg680kb-mv310
+ tools for building out-of-tree modules against Linux 6.18.71-hg680kb-mv310
  (built with LLVM=1 CC=clang LD=ld.lld).
-Filename: pool/main/linux-headers-6.18.70-hg680kb-mv310_6.18.70-1_arm64.deb
-Size: 8843396
-MD5sum: bbded874d5798434bd589d9bc7fee47e
-SHA1: 4bbd10c676f7ecd2468ca9297fde38b2b8a24496
-SHA256: ec4fbdc38bf596b7766a662448af6d5d10ff1288d9a298be4666907552cac8b5
+Filename: pool/main/linux-headers-6.18.71-hg680kb-mv310_6.18.71-1_arm64.deb
+Size: 8845932
+MD5sum: ad546d60048b8449dcdd17afab9e235b
+SHA1: 8fa55e91cafbac7e5d5d6f2a2d61cf0960726c0f
+SHA256: 773b59ac8c5296bdb51b6df4f86a3a519a4dededcec329a0df3b45d137b08ac2
 
 Package: linux-kernel-cm311-3
-Version: 6.18.70-20261221-1
+Version: 6.18.71-20261224-1
 Architecture: arm64
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
-Installed-Size: 17267
+Installed-Size: 17431
 Protected: yes
 Depends: kmod
 Section: kernel
 Priority: optional
-Description: Linux 6.18.70 kernel image and modules for CM311-3
- Safely installs /lib/modules/6.18.70-cm311-3 and flashes boot-emmc.img to /dev/disk/by-partlabel/boot
+Description: Linux 6.18.71 kernel image and modules for CM311-3
+ Safely installs /lib/modules/6.18.71-cm311-3 and flashes boot-emmc.img to /dev/disk/by-partlabel/boot
  with board verification, backup and SHA-256 readback check.
-Filename: pool/main/linux-kernel-cm311-3_6.18.70-20261221-1_arm64.deb
-Size: 7953232
-MD5sum: 3373ff59b6c83d781cf9bd8c7bbc1745
-SHA1: 6499bd2bd88d0fb579d36e078fc2ceabbb5bc8ed
-SHA256: f0b24565c89c1023ddef37c3c52cf86bcd88b27d6cc04c26d7922a6c7bbe7ed1
+Filename: pool/main/linux-kernel-cm311-3_6.18.71-20261224-1_arm64.deb
+Size: 8027880
+MD5sum: aba0442e63a438b6e099a90ea16038e6
+SHA1: d9fc71112b3c9fafd2fbf0236713504c0158c9da
+SHA256: c253cb631b74b5522fb44372a875dc86dc46ee7660e9433417cafd51044e4002
 
 Package: linux-kernel-cm311-5s
-Version: 6.18.70-20261221-1
+Version: 6.18.71-20261224-1
 Architecture: arm64
 Maintainer: HiSilicon-Development <repo@hisilicon-development.github.io>
-Installed-Size: 8189
+Installed-Size: 8599
 Protected: yes
 Depends: kmod
 Section: kernel
 Priority: optional
-Description: Linux 6.18.70 kernel image and modules for CM311-5S
- Safely installs /lib/modules/6.18.70-cm311-5s and flashes kernel-bundle.uImage to /dev/mmcblk0p4
+Description: Linux 6.18.71 kernel image and modules for CM311-5S
+ Safely installs /lib/modules/6.18.71-cm311-5s and flashes kernel-bundle.uImage to /dev/mmcblk0p4
  with board verification, backup and SHA-256 readback check.
-Filename: pool/main/linux-kernel-cm311-5s_6.18.70-20261221-1_arm64.deb
-Size: 8363088
-MD5sum: bbe383afa9712c38834a123cb68bff4e
-SHA1: d1d7717cf8994da466b5a91912fbc8d6e3f9ceec
-SHA256: 341a3b730d31e2df52d4cd1c534c2d36bb8f0975a690f6f5bfbc4815143a574b
+Filename: pool/main/linux-kernel-cm311-5s_6.18.71-20261224-1_arm64.deb
+Size: 8779792
+MD5sum: f113cf4aec11ab983202c7e8eac5e4f0
+SHA1: c93dc20d2245dc3cded63453841566dcba6cfcc3
+SHA256: 72fd7347060f9f71df3eff98f3c502b5a228784d3d3998c683663ab393bcbf41
 

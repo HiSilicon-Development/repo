@@ -2,22 +2,22 @@ Origin: HiSilicon-Development
 Label: DVB-IP & Multi-Board ARM64 APT Repository
 Suite: stable
 Codename: stable
-Date: Sun, 20 Dec 2026 20:10:11 UTC
+Date: Thu, 24 Dec 2026 06:16:34 UTC
 Architectures: arm64 all
 Components: main
-Description: Multi-board Linux 6.18.70 ARM64 Kernel, Headers, Firmware, Panel and Media APT Repository
+Description: Multi-board Linux 6.18.71 ARM64 Kernel, Headers, Firmware, Panel and Media APT Repository
 MD5Sum:
- 37e2b11ffc701af5f06ddb9277430a46             1355 main/binary-all/Packages
- bd167f243629f766a9547b7835f839a7              736 main/binary-all/Packages.gz
- fa245657cf908d6f62cfdd54e55ba876            17485 main/binary-arm64/Packages
- bba7341eee4800fa6197ab1aaff447a1             4345 main/binary-arm64/Packages.gz
+ 9a82fec608409914bedfe5eca4080cf9             1355 main/binary-all/Packages
+ bf6b783ce62c50c3094e81c1b9f711ac              735 main/binary-all/Packages.gz
+ 225aa41337a29eb062b199c95b91948e            17384 main/binary-arm64/Packages
+ 19a2091510fb16a481e803e3a09a930a             4293 main/binary-arm64/Packages.gz
 SHA1:
- b5090b5cf0ec5930a94cc0ee4791dd49f8c6554a             1355 main/binary-all/Packages
- b28f7759a8183fd24c5586b7d710b90813e0b981              736 main/binary-all/Packages.gz
- aa00dab85bb2dd4c0f75de9a1902595f95599f27            17485 main/binary-arm64/Packages
- 0de160925e30d44f4c45df4b5e0f76dc1f0a9a91             4345 main/binary-arm64/Packages.gz
+ e54bca5e0b841bb4ade256c1a57188fe892434d2             1355 main/binary-all/Packages
+ db42b52651c0cab6fe5d0a7fc95e44e1bd2e9a7d              735 main/binary-all/Packages.gz
+ 4a83014c2e09c07279ed0c7f0fff7c1d454e71fb            17384 main/binary-arm64/Packages
+ ee7e74dc475ea1f8333b108c68c1e4dfae768b6a             4293 main/binary-arm64/Packages.gz
 SHA256:
- d73dd80eaa5888ad34857d1743f47f1dc61d98acef061e8c306f79a6bd6dc419             1355 main/binary-all/Packages
- d43c6ca3cc6e7e9b9cc6943fbe0f794b7d96d93f635758f5e07b0ecd7862ea60              736 main/binary-all/Packages.gz
- 3ca89929fefd035ce2f088308e86dfe333c4d34a0d478ee62d4c04b9fb2d0d16            17485 main/binary-arm64/Packages
- dffab76b5671451f86ba965506690e9e9dc0e87421d439dd07ac563ccd46cb66             4345 main/binary-arm64/Packages.gz
+ 2a78ec8337ebe44f2a2a914018ec580bd22306f3ef6a349b7a8d188541227c25             1355 main/binary-all/Packages
+ 1304c13a64fd44293beaa54dae647d560a41e0014c8dee0cb377c9c75b114d30              735 main/binary-all/Packages.gz
+ 56feba82cc9f094e687dda851bcda44e5a50260b807d4f467ee47ea05b67c87b            17384 main/binary-arm64/Packages
+ 3ac59c6614feae89fdb3a061e9afabedeba3f1fbf2efec0d26d291481c2b599d             4293 main/binary-arm64/Packages.gz
